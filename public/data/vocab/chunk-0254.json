@@ -1,0 +1,358 @@
+{
+  "words": [
+    {
+      "中文": [
+        "槽坊"
+      ],
+      "英文": [
+        "brewery",
+        "papermaking craft shop"
+      ],
+      "pinyin": "cao fang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "槽钢"
+      ],
+      "英文": [
+        "steel groove",
+        "V-shaped steel bar"
+      ],
+      "pinyin": "cao gang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "槽孔"
+      ],
+      "英文": [
+        "slot",
+        "groove",
+        "slotted hole"
+      ],
+      "pinyin": "cao kong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "槽头"
+      ],
+      "英文": [
+        "feeding trough in stable"
+      ],
+      "pinyin": "cao tou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "槽位"
+      ],
+      "英文": [
+        "slot"
+      ],
+      "pinyin": "cao wei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "槽牙"
+      ],
+      "英文": [
+        "molar; back tooth"
+      ],
+      "pinyin": "cao ya",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "草耙"
+      ],
+      "英文": [
+        "a rake"
+      ],
+      "pinyin": "cao pa",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草包"
+      ],
+      "英文": [
+        "clumsy oaf",
+        "a good-for-nothing",
+        "bag filled with straw",
+        "bag made of woven straw"
+      ],
+      "pinyin": "cao bao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草本"
+      ],
+      "英文": [
+        "herbaceous",
+        "original draft"
+      ],
+      "pinyin": "cao ben",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草编"
+      ],
+      "英文": [
+        "straw weaving"
+      ],
+      "pinyin": "cao bian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草草"
+      ],
+      "英文": [
+        "hastily",
+        "carelessly"
+      ],
+      "pinyin": "cao cao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "草场"
+      ],
+      "英文": [
+        "pastureland"
+      ],
+      "pinyin": "cao chang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草丛"
+      ],
+      "英文": [
+        "underbrush"
+      ],
+      "pinyin": "cao cong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草地"
+      ],
+      "英文": [
+        "sod",
+        "lawn",
+        "turf",
+        "meadow"
+      ],
+      "pinyin": "cao di",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "草甸"
+      ],
+      "英文": [
+        "meadow"
+      ],
+      "pinyin": "cao dian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "草垫"
+      ],
+      "英文": [
+        "straw mattress"
+      ],
+      "pinyin": "cao dian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草秆"
+      ],
+      "英文": [
+        "straw",
+        "grain stalks"
+      ],
+      "pinyin": "cao gan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "草稿"
+      ],
+      "英文": [
+        "draft",
+        "sketch",
+        "outline"
+      ],
+      "pinyin": "cao gao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "草根"
+      ],
+      "英文": [
+        "grass roots"
+      ],
+      "pinyin": "cao gen",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草菇"
+      ],
+      "英文": [
+        "straw mushroom",
+        "paddy straw mushroom"
+      ],
+      "pinyin": "cao gu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草果"
+      ],
+      "英文": [
+        "strawberry",
+        "black cardamom"
+      ],
+      "pinyin": "cao guo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草海"
+      ],
+      "英文": [
+        "Caohai Lake, Guizhou"
+      ],
+      "pinyin": "cao hai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "草鸡"
+      ],
+      "英文": [
+        "hen",
+        "cowardly",
+        "free-range chicken"
+      ],
+      "pinyin": "cao ji",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "草荐"
+      ],
+      "英文": [
+        "palliasse",
+        "straw mattress"
+      ],
+      "pinyin": "cao jian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草寇"
+      ],
+      "英文": [
+        "bandits"
+      ],
+      "pinyin": "cao kou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "草料"
+      ],
+      "英文": [
+        "fodder"
+      ],
+      "pinyin": "cao liao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "草鹭"
+      ],
+      "英文": [
+        "purple heron"
+      ],
+      "pinyin": "cao lu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草莽"
+      ],
+      "英文": [
+        "wilderness",
+        "uncultivated land",
+        "a rank growth of grass"
+      ],
+      "pinyin": "cao mang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草帽"
+      ],
+      "英文": [
+        "straw hat"
+      ],
+      "pinyin": "cao mao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "草莓"
+      ],
+      "英文": [
+        "hickey",
+        "strawberry",
+        "love bite"
+      ],
+      "pinyin": "cao mei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

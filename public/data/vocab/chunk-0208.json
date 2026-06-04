@@ -1,0 +1,363 @@
+{
+  "words": [
+    {
+      "中文": [
+        "编列"
+      ],
+      "英文": [
+        "compile",
+        "prepare",
+        "arrange in order"
+      ],
+      "pinyin": "bian lie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编录"
+      ],
+      "英文": [
+        "edit extracts",
+        "select and edict"
+      ],
+      "pinyin": "bian lu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "编码"
+      ],
+      "英文": [
+        "code",
+        "code",
+        "encode"
+      ],
+      "pinyin": "bian ma",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编目"
+      ],
+      "英文": [
+        "list",
+        "catalogue",
+        "make a catalogue"
+      ],
+      "pinyin": "bian mu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编排"
+      ],
+      "英文": [
+        "arrange",
+        "lay out"
+      ],
+      "pinyin": "bian pai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编曲"
+      ],
+      "英文": [
+        "compose",
+        "arrangement"
+      ],
+      "pinyin": "bian qu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编入"
+      ],
+      "英文": [
+        "assign",
+        "include"
+      ],
+      "pinyin": "bian ru",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编审"
+      ],
+      "英文": [
+        "copy-edit",
+        "copy editor"
+      ],
+      "pinyin": "bian shen",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "编舞"
+      ],
+      "英文": [
+        "choreography",
+        "choreographer"
+      ],
+      "pinyin": "bian wu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "编务"
+      ],
+      "英文": [
+        "editing"
+      ],
+      "pinyin": "bian wu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编写"
+      ],
+      "英文": [
+        "compile"
+      ],
+      "pinyin": "bian xie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编修"
+      ],
+      "英文": [
+        "compile and edit"
+      ],
+      "pinyin": "bian xiu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "编选"
+      ],
+      "英文": [
+        "compile",
+        "select and edit"
+      ],
+      "pinyin": "bian xuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编译"
+      ],
+      "英文": [
+        "compile",
+        "translator-editor",
+        "translate and edit"
+      ],
+      "pinyin": "bian yi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编印"
+      ],
+      "英文": [
+        "publish",
+        "compile and print"
+      ],
+      "pinyin": "bian yin",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编造"
+      ],
+      "英文": [
+        "invent",
+        "compile",
+        "concoct",
+        "fabricate",
+        "draw up"
+      ],
+      "pinyin": "bian zao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编者"
+      ],
+      "英文": [
+        "editor; compiler"
+      ],
+      "pinyin": "bian zhe",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "编制"
+      ],
+      "英文": [
+        "establish"
+      ],
+      "pinyin": "bian zhi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "编钟"
+      ],
+      "英文": [
+        "set of bells"
+      ],
+      "pinyin": "bian zhong",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "编注"
+      ],
+      "英文": [
+        "editor's note"
+      ],
+      "pinyin": "bian zhu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "编著"
+      ],
+      "英文": [
+        "write",
+        "compile"
+      ],
+      "pinyin": "bian zhu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编撰"
+      ],
+      "英文": [
+        "edit",
+        "compile"
+      ],
+      "pinyin": "bian zhuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "编组"
+      ],
+      "英文": [
+        "marshalling",
+        "organize into groups"
+      ],
+      "pinyin": "bian zu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "编纂"
+      ],
+      "英文": [
+        "compile"
+      ],
+      "pinyin": "bian zuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "萹蓄"
+      ],
+      "英文": [
+        "knotgrass"
+      ],
+      "pinyin": "bian xu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "蝙蝠"
+      ],
+      "英文": [
+        "bat"
+      ],
+      "pinyin": "bian fu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "鳊鱼"
+      ],
+      "英文": [
+        "white Amur bream"
+      ],
+      "pinyin": "bian yu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "鞭笞"
+      ],
+      "英文": [
+        "flog",
+        "lash",
+        "whip",
+        "urge or goad along"
+      ],
+      "pinyin": "bian chi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "鞭虫"
+      ],
+      "英文": [
+        "whipworm"
+      ],
+      "pinyin": "bian chong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "鞭打"
+      ],
+      "英文": [
+        "whip",
+        "lash",
+        "flog",
+        "thrash"
+      ],
+      "pinyin": "bian da",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

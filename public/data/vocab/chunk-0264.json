@@ -1,0 +1,356 @@
+{
+  "words": [
+    {
+      "中文": [
+        "禅房"
+      ],
+      "英文": [
+        "a temple"
+      ],
+      "pinyin": "chan fang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "禅林"
+      ],
+      "英文": [
+        "a Buddhist temple"
+      ],
+      "pinyin": "chan lin",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "禅让"
+      ],
+      "英文": [
+        "abdicate"
+      ],
+      "pinyin": "shan rang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "禅堂"
+      ],
+      "英文": [
+        "meditation room"
+      ],
+      "pinyin": "chan tang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "禅位"
+      ],
+      "英文": [
+        "abdicate"
+      ],
+      "pinyin": "shan wei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "禅修"
+      ],
+      "英文": [
+        "practice Zen"
+      ],
+      "pinyin": "chan xiu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "禅院"
+      ],
+      "英文": [
+        "Buddhist hall"
+      ],
+      "pinyin": "chan yuan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "禅宗"
+      ],
+      "英文": [
+        "Zen Buddhism"
+      ],
+      "pinyin": "chan zong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "馋鬼"
+      ],
+      "英文": [
+        "glutton; greedy pig"
+      ],
+      "pinyin": "chan gui",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "馋痨"
+      ],
+      "英文": [
+        "gluttony"
+      ],
+      "pinyin": "chan lao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "馋人"
+      ],
+      "英文": [
+        "glutton",
+        "appetizing",
+        "greedy person",
+        "make one's mouth water"
+      ],
+      "pinyin": "chan ren",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "馋嘴"
+      ],
+      "英文": [
+        "glutton",
+        "gluttonous"
+      ],
+      "pinyin": "chan zui",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "缠夹"
+      ],
+      "英文": [
+        "annoy",
+        "bother",
+        "harass"
+      ],
+      "pinyin": "chan jia",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "缠结"
+      ],
+      "英文": [
+        "knot",
+        "entangle",
+        "coil around"
+      ],
+      "pinyin": "chan jie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "缠络"
+      ],
+      "英文": [
+        "wind around",
+        "twist and turn"
+      ],
+      "pinyin": "chan luo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "缠绵"
+      ],
+      "英文": [
+        "touching",
+        "lingering"
+      ],
+      "pinyin": "chan mian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "缠扰"
+      ],
+      "英文": [
+        "harass",
+        "disturb"
+      ],
+      "pinyin": "chan rao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "缠手"
+      ],
+      "英文": [
+        "troublesome",
+        "hard to deal with"
+      ],
+      "pinyin": "chan shou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "缠足"
+      ],
+      "英文": [
+        "foot-binding"
+      ],
+      "pinyin": "chan zu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "蝉联"
+      ],
+      "英文": [
+        "continue in a post",
+        "stay at number one",
+        "in successive years",
+        "defend a championship"
+      ],
+      "pinyin": "chan lian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "蝉鸣"
+      ],
+      "英文": [
+        "song of cicadas",
+        "chirping of insects"
+      ],
+      "pinyin": "chan ming",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "蝉蜕"
+      ],
+      "英文": [
+        "cicada slough",
+        "fig. to free oneself",
+        "extricate oneself from"
+      ],
+      "pinyin": "chan tui",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "蝉虾"
+      ],
+      "英文": [
+        "slipper lobster"
+      ],
+      "pinyin": "chan xia",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "蝉衣"
+      ],
+      "英文": [
+        "cicada slough"
+      ],
+      "pinyin": "chan yi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "蝉翼"
+      ],
+      "英文": [
+        "cicada's wing"
+      ],
+      "pinyin": "chan yi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "潺潺"
+      ],
+      "英文": [
+        "murmur",
+        "babble"
+      ],
+      "pinyin": "chan chan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "蟾蜍"
+      ],
+      "英文": [
+        "toad"
+      ],
+      "pinyin": "chan chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "产出"
+      ],
+      "英文": [
+        "output",
+        "produce"
+      ],
+      "pinyin": "chan chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "产道"
+      ],
+      "英文": [
+        "birth canal"
+      ],
+      "pinyin": "chan dao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "产地"
+      ],
+      "英文": [
+        "source",
+        "place of origin",
+        "manufacturing location"
+      ],
+      "pinyin": "chan di",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

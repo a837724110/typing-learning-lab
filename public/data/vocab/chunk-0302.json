@@ -1,0 +1,373 @@
+{
+  "words": [
+    {
+      "中文": [
+        "出去"
+      ],
+      "英文": [
+        "go out"
+      ],
+      "pinyin": "chu qu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出圈"
+      ],
+      "英文": [
+        "muck out"
+      ],
+      "pinyin": "chu juan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出拳"
+      ],
+      "英文": [
+        "throw a punch"
+      ],
+      "pinyin": "chu quan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出缺"
+      ],
+      "英文": [
+        "fall vacant"
+      ],
+      "pinyin": "chu que",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出让"
+      ],
+      "英文": [
+        "transfer"
+      ],
+      "pinyin": "chu rang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出入"
+      ],
+      "英文": [
+        "discrepancy",
+        "inconsistent",
+        "entrance and exit",
+        "go out and come in",
+        "expenditure and income"
+      ],
+      "pinyin": "chu ru",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出赛"
+      ],
+      "英文": [
+        "compete",
+        "take part"
+      ],
+      "pinyin": "chu sai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出山"
+      ],
+      "英文": [
+        "leave the mountain",
+        "take a leading position"
+      ],
+      "pinyin": "chu shan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出声"
+      ],
+      "英文": [
+        "speak",
+        "cry out",
+        "make a sound"
+      ],
+      "pinyin": "chu sheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出师"
+      ],
+      "英文": [
+        "graduate",
+        "send out troops",
+        "finish apprenticeship"
+      ],
+      "pinyin": "chu shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出使"
+      ],
+      "英文": [
+        "go abroad as ambassador"
+      ],
+      "pinyin": "chu shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出世"
+      ],
+      "英文": [
+        "be born",
+        "come into being"
+      ],
+      "pinyin": "chu shi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出仕"
+      ],
+      "英文": [
+        "take up an official post"
+      ],
+      "pinyin": "chu shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出示"
+      ],
+      "英文": [
+        "show",
+        "display"
+      ],
+      "pinyin": "chu shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出事"
+      ],
+      "英文": [
+        "have an accident",
+        "meet with a mishap"
+      ],
+      "pinyin": "chu shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出手"
+      ],
+      "英文": [
+        "spend",
+        "dispose of",
+        "undertake a task"
+      ],
+      "pinyin": "chu shou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出售"
+      ],
+      "英文": [
+        "sell",
+        "offer for sale",
+        "put on the market"
+      ],
+      "pinyin": "chu shou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出书"
+      ],
+      "英文": [
+        "publish books"
+      ],
+      "pinyin": "chu shu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出水"
+      ],
+      "英文": [
+        "discharge water",
+        "break the surface",
+        "appear out of the water"
+      ],
+      "pinyin": "chu shui",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出台"
+      ],
+      "英文": [
+        "appear on stage",
+        "appear publicly",
+        "officially launch",
+        "leave with a client"
+      ],
+      "pinyin": "chu tai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出逃"
+      ],
+      "英文": [
+        "flee",
+        "run away"
+      ],
+      "pinyin": "chu tao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出题"
+      ],
+      "英文": [
+        "draw up the theme"
+      ],
+      "pinyin": "chu ti",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出庭"
+      ],
+      "英文": [
+        "appear in court"
+      ],
+      "pinyin": "chu ting",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出头"
+      ],
+      "英文": [
+        "stick out",
+        "a little more than",
+        "take the initiative",
+        "get out of a predicament"
+      ],
+      "pinyin": "chu tou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出土"
+      ],
+      "英文": [
+        "unearthed",
+        "dig up",
+        "appear in an excavation"
+      ],
+      "pinyin": "chu tu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出脱"
+      ],
+      "英文": [
+        "vindicate",
+        "find excuses",
+        "extricate sb",
+        "manage to sell",
+        "dispose of sth"
+      ],
+      "pinyin": "chu tuo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出外"
+      ],
+      "英文": [
+        "go out",
+        "leave for another place"
+      ],
+      "pinyin": "chu wai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出亡"
+      ],
+      "英文": [
+        "go into exile"
+      ],
+      "pinyin": "chu wang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出险"
+      ],
+      "英文": [
+        "a danger appears",
+        "get out of trouble",
+        "escape from danger",
+        "threatened by danger"
+      ],
+      "pinyin": "chu xian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "出线"
+      ],
+      "英文": [
+        "make the grade",
+        "achieve success",
+        "go out of bounds",
+        "go over the line"
+      ],
+      "pinyin": "chu xian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

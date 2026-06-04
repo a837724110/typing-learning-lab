@@ -1,0 +1,354 @@
+{
+  "words": [
+    {
+      "中文": [
+        "承继"
+      ],
+      "英文": [
+        "inherit",
+        "adoption"
+      ],
+      "pinyin": "cheng ji",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承建"
+      ],
+      "英文": [
+        "construct under contract"
+      ],
+      "pinyin": "cheng jian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "承接"
+      ],
+      "英文": [
+        "accept",
+        "receive",
+        "carry on"
+      ],
+      "pinyin": "cheng jie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承蒙"
+      ],
+      "英文": [
+        "be indebted"
+      ],
+      "pinyin": "cheng meng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "承平"
+      ],
+      "英文": [
+        "peaceful",
+        "peace and prosperity"
+      ],
+      "pinyin": "cheng ping",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承让"
+      ],
+      "英文": [
+        "you let me win"
+      ],
+      "pinyin": "cheng rang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "承顺"
+      ],
+      "英文": [
+        "submit to",
+        "comply with"
+      ],
+      "pinyin": "cheng shun",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "承头"
+      ],
+      "英文": [
+        "take responsibility"
+      ],
+      "pinyin": "cheng tou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "承托"
+      ],
+      "英文": [
+        "bear",
+        "support",
+        "prop up"
+      ],
+      "pinyin": "cheng tuo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承望"
+      ],
+      "英文": [
+        "expect",
+        "look forward to"
+      ],
+      "pinyin": "cheng wang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承袭"
+      ],
+      "英文": [
+        "adopt",
+        "follow",
+        "inherit"
+      ],
+      "pinyin": "cheng xi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承销"
+      ],
+      "英文": [
+        "consignee",
+        "underwrite",
+        "underwriting",
+        "sell as agent"
+      ],
+      "pinyin": "cheng xiao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "承应"
+      ],
+      "英文": [
+        "agree",
+        "promise"
+      ],
+      "pinyin": "cheng ying",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承运"
+      ],
+      "英文": [
+        "provide transport"
+      ],
+      "pinyin": "cheng yun",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "承载"
+      ],
+      "英文": [
+        "sustain",
+        "bear the weight"
+      ],
+      "pinyin": "cheng zai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承重"
+      ],
+      "英文": [
+        "load-bearing",
+        "bear a load"
+      ],
+      "pinyin": "cheng zhong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "承转"
+      ],
+      "英文": [
+        "transmit a document"
+      ],
+      "pinyin": "cheng zhuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "承租"
+      ],
+      "英文": [
+        "rent",
+        "lease"
+      ],
+      "pinyin": "cheng zu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "承做"
+      ],
+      "英文": [
+        "undertake",
+        "take on"
+      ],
+      "pinyin": "cheng zuo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "诚笃"
+      ],
+      "英文": [
+        "honest",
+        "sincere and serious"
+      ],
+      "pinyin": "cheng du",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "诚服"
+      ],
+      "英文": [
+        "be completely convinced"
+      ],
+      "pinyin": "cheng fu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "诚聘"
+      ],
+      "英文": [
+        "seek to recruit"
+      ],
+      "pinyin": "cheng pin",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "诚朴"
+      ],
+      "英文": [
+        "simple and sincere"
+      ],
+      "pinyin": "cheng pu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "诚然"
+      ],
+      "英文": [
+        "true!",
+        "indeed"
+      ],
+      "pinyin": "cheng ran",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "诚如"
+      ],
+      "英文": [
+        "it is exactly as"
+      ],
+      "pinyin": "cheng ru",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "诚心"
+      ],
+      "英文": [
+        "sincerity"
+      ],
+      "pinyin": "cheng xin",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "诚邀"
+      ],
+      "英文": [
+        "we warmly invite"
+      ],
+      "pinyin": "cheng yao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "诚意"
+      ],
+      "英文": [
+        "sincerity; good faith"
+      ],
+      "pinyin": "cheng yi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "城邦"
+      ],
+      "英文": [
+        "a city state"
+      ],
+      "pinyin": "cheng bang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "城步"
+      ],
+      "英文": [
+        "see 城步苗族自治縣|城步苗族自治县"
+      ],
+      "pinyin": "cheng bu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

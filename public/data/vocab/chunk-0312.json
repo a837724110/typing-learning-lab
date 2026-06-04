@@ -1,0 +1,345 @@
+{
+  "words": [
+    {
+      "中文": [
+        "船东"
+      ],
+      "英文": [
+        "ship owner"
+      ],
+      "pinyin": "chuan dong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船队"
+      ],
+      "英文": [
+        "fleet"
+      ],
+      "pinyin": "chuan dui",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船舵"
+      ],
+      "英文": [
+        "rudder",
+        "helm of a ship"
+      ],
+      "pinyin": "chuan duo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船帆"
+      ],
+      "英文": [
+        "sail"
+      ],
+      "pinyin": "chuan fan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船方"
+      ],
+      "英文": [
+        "ship"
+      ],
+      "pinyin": "chuan fang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船夫"
+      ],
+      "英文": [
+        "boatman"
+      ],
+      "pinyin": "chuan fu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船工"
+      ],
+      "英文": [
+        "boatman",
+        "boat builder"
+      ],
+      "pinyin": "chuan gong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船户"
+      ],
+      "英文": [
+        "boatman",
+        "boat dweller"
+      ],
+      "pinyin": "chuan hu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船货"
+      ],
+      "英文": [
+        "cargo"
+      ],
+      "pinyin": "chuan huo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船籍"
+      ],
+      "英文": [
+        "ship's registry"
+      ],
+      "pinyin": "chuan ji",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "船家"
+      ],
+      "英文": [
+        "boatman",
+        "boat dweller"
+      ],
+      "pinyin": "chuan jia",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船舰"
+      ],
+      "英文": [
+        "navy vessel",
+        "patrol boat"
+      ],
+      "pinyin": "chuan jian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船桨"
+      ],
+      "英文": [
+        "oar"
+      ],
+      "pinyin": "chuan jiang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船壳"
+      ],
+      "英文": [
+        "hull"
+      ],
+      "pinyin": "chuan ke",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船缆"
+      ],
+      "英文": [
+        "rigging",
+        "ship's hawser"
+      ],
+      "pinyin": "chuan lan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船模"
+      ],
+      "英文": [
+        "model ship; model boat"
+      ],
+      "pinyin": "chuan mo",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "船篷"
+      ],
+      "英文": [
+        "ship's sail"
+      ],
+      "pinyin": "chuan peng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船票"
+      ],
+      "英文": [
+        "ship ticket"
+      ],
+      "pinyin": "chuan piao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船艄"
+      ],
+      "英文": [
+        "stern of boat"
+      ],
+      "pinyin": "chuan shao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "船身"
+      ],
+      "英文": [
+        "hull",
+        "body of a ship"
+      ],
+      "pinyin": "chuan shen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船首"
+      ],
+      "英文": [
+        "ship's bow"
+      ],
+      "pinyin": "chuan shou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船梯"
+      ],
+      "英文": [
+        "ship's ladder"
+      ],
+      "pinyin": "chuan ti",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船体"
+      ],
+      "英文": [
+        "hull",
+        "body of a ship"
+      ],
+      "pinyin": "chuan ti",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船袜"
+      ],
+      "英文": [
+        "ankle socks",
+        "invisible socks"
+      ],
+      "pinyin": "chuan wa",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船尾"
+      ],
+      "英文": [
+        "aft",
+        "back end of a ship"
+      ],
+      "pinyin": "chuan wei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船位"
+      ],
+      "英文": [
+        "ship's position"
+      ],
+      "pinyin": "chuan wei",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "船坞"
+      ],
+      "英文": [
+        "dock; shipyard"
+      ],
+      "pinyin": "chuan wu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船舷"
+      ],
+      "英文": [
+        "the sides of a ship"
+      ],
+      "pinyin": "chuan xian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "船营"
+      ],
+      "英文": [
+        "see 船營區|船营区"
+      ],
+      "pinyin": "chuan ying",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船员"
+      ],
+      "英文": [
+        "sailor",
+        "crew member"
+      ],
+      "pinyin": "chuan yuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

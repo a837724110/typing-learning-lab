@@ -1,0 +1,358 @@
+{
+  "words": [
+    {
+      "中文": [
+        "差价"
+      ],
+      "英文": [
+        "difference in price"
+      ],
+      "pinyin": "cha jia",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "差劲"
+      ],
+      "英文": [
+        "bad",
+        "disappointing",
+        "no good",
+        "below average"
+      ],
+      "pinyin": "cha jin",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差谬"
+      ],
+      "英文": [
+        "error"
+      ],
+      "pinyin": "cha miu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差派"
+      ],
+      "英文": [
+        "dispatch"
+      ],
+      "pinyin": "chai pai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差评"
+      ],
+      "英文": [
+        "poor evaluation",
+        "adverse criticism"
+      ],
+      "pinyin": "cha ping",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "差遣"
+      ],
+      "英文": [
+        "send"
+      ],
+      "pinyin": "chai qian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差商"
+      ],
+      "英文": [
+        "finite difference",
+        "divided difference",
+        "difference quotient"
+      ],
+      "pinyin": "cha shang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "差生"
+      ],
+      "英文": [
+        "weak student"
+      ],
+      "pinyin": "cha sheng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "差失"
+      ],
+      "英文": [
+        "mistake",
+        "slip-up"
+      ],
+      "pinyin": "cha shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差使"
+      ],
+      "英文": [
+        "send",
+        "assign",
+        "appoint",
+        "official messenger",
+        "servants of an official"
+      ],
+      "pinyin": "chai shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差事"
+      ],
+      "英文": [
+        "poor",
+        "not up to standard"
+      ],
+      "pinyin": "cha shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差数"
+      ],
+      "英文": [
+        "difference"
+      ],
+      "pinyin": "cha shu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "差误"
+      ],
+      "英文": [
+        "mistake"
+      ],
+      "pinyin": "cha wu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差异"
+      ],
+      "英文": [
+        "difference; discrepancy"
+      ],
+      "pinyin": "cha yi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "差役"
+      ],
+      "英文": [
+        "bailiff of feudal yamen"
+      ],
+      "pinyin": "chai yi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "差远"
+      ],
+      "英文": [
+        "inferior",
+        "be mistaken",
+        "not up to par",
+        "fall far short"
+      ],
+      "pinyin": "cha yuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拆除"
+      ],
+      "英文": [
+        "remove",
+        "demolish",
+        "dismantle",
+        "tear down"
+      ],
+      "pinyin": "chai chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拆穿"
+      ],
+      "英文": [
+        "expose",
+        "unmask",
+        "see through"
+      ],
+      "pinyin": "chai chuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拆分"
+      ],
+      "英文": [
+        "break up into parts"
+      ],
+      "pinyin": "chai fen",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拆封"
+      ],
+      "英文": [
+        "open"
+      ],
+      "pinyin": "chai feng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拆毁"
+      ],
+      "英文": [
+        "demolish; to tear down"
+      ],
+      "pinyin": "chai hui",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拆机"
+      ],
+      "英文": [
+        "dismantle a machine"
+      ],
+      "pinyin": "chai ji",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拆家"
+      ],
+      "英文": [
+        "wreck the house",
+        "low-level drug dealer"
+      ],
+      "pinyin": "chai jia",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拆解"
+      ],
+      "英文": [
+        "disassemble"
+      ],
+      "pinyin": "chai jie",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拆借"
+      ],
+      "英文": [
+        "make a short-term loan"
+      ],
+      "pinyin": "chai jie",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拆开"
+      ],
+      "英文": [
+        "unpick",
+        "dismantle",
+        "disassemble",
+        "open up"
+      ],
+      "pinyin": "chai kai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拆散"
+      ],
+      "英文": [
+        "break up"
+      ],
+      "pinyin": "chai san",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拆台"
+      ],
+      "英文": [
+        "dismantle the stage"
+      ],
+      "pinyin": "chai tai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拆息"
+      ],
+      "英文": [
+        "daily interest on a loan"
+      ],
+      "pinyin": "chai xi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拆洗"
+      ],
+      "英文": [
+        "unpick and wash"
+      ],
+      "pinyin": "chai xi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

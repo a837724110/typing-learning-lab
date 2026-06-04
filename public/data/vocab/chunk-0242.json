@@ -1,0 +1,360 @@
+{
+  "words": [
+    {
+      "中文": [
+        "簿记"
+      ],
+      "英文": [
+        "bookkeeping"
+      ],
+      "pinyin": "bu ji",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "簿子"
+      ],
+      "英文": [
+        "book",
+        "notebook"
+      ],
+      "pinyin": "bu zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "嚓嚓"
+      ],
+      "英文": [
+        "scraping sound",
+        "ripping of fabric",
+        "screeching of tires"
+      ],
+      "pinyin": "ca ca",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "擦边"
+      ],
+      "英文": [
+        "be marginal"
+      ],
+      "pinyin": "ca bian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "擦除"
+      ],
+      "英文": [
+        "erase"
+      ],
+      "pinyin": "ca chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "擦掉"
+      ],
+      "英文": [
+        "wipe"
+      ],
+      "pinyin": "ca diao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "擦干"
+      ],
+      "英文": [
+        "wipe dry"
+      ],
+      "pinyin": "ca gan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "擦亮"
+      ],
+      "英文": [
+        "polish"
+      ],
+      "pinyin": "ca liang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "擦掠"
+      ],
+      "英文": [
+        "graze",
+        "scratch",
+        "brush against"
+      ],
+      "pinyin": "ca lüe",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "擦抹"
+      ],
+      "英文": [
+        "wipe"
+      ],
+      "pinyin": "ca mo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "擦拭"
+      ],
+      "英文": [
+        "wipe clean"
+      ],
+      "pinyin": "ca shi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "擦丝"
+      ],
+      "英文": [
+        "grate ; to shred"
+      ],
+      "pinyin": "ca si",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "擦洗"
+      ],
+      "英文": [
+        "swab",
+        "clean",
+        "scrub",
+        "wipe and wash"
+      ],
+      "pinyin": "ca xi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "擦写"
+      ],
+      "英文": [
+        "erase"
+      ],
+      "pinyin": "ca xie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "擦音"
+      ],
+      "英文": [
+        "fricative"
+      ],
+      "pinyin": "ca yin",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "擦油"
+      ],
+      "英文": [
+        "oil",
+        "anoint"
+      ],
+      "pinyin": "ca you",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "擦撞"
+      ],
+      "英文": [
+        "sideswipe"
+      ],
+      "pinyin": "ca zhuang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "擦子"
+      ],
+      "英文": [
+        "eraser",
+        "grater",
+        "shredder"
+      ],
+      "pinyin": "ca zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "礤床"
+      ],
+      "英文": [
+        "grater",
+        "vegetable shredder"
+      ],
+      "pinyin": "ca chuang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "猜测"
+      ],
+      "英文": [
+        "guess",
+        "surmise",
+        "conjecture"
+      ],
+      "pinyin": "cai ce",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "猜度"
+      ],
+      "英文": [
+        "surmise",
+        "conjecture"
+      ],
+      "pinyin": "cai duo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "猜谜"
+      ],
+      "英文": [
+        "guess",
+        "answer a riddle"
+      ],
+      "pinyin": "cai mi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "猜拳"
+      ],
+      "英文": [
+        "morra",
+        "finger-guessing game",
+        "rock-paper-scissors game"
+      ],
+      "pinyin": "cai quan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "猜想"
+      ],
+      "英文": [
+        "hypothesis"
+      ],
+      "pinyin": "cai xiang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "猜疑"
+      ],
+      "英文": [
+        "suspect",
+        "suspicious",
+        "misgivings",
+        "have misgivings"
+      ],
+      "pinyin": "cai yi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "猜着"
+      ],
+      "英文": [
+        "guess correctly"
+      ],
+      "pinyin": "cai zhao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "猜中"
+      ],
+      "英文": [
+        "guess correctly"
+      ],
+      "pinyin": "cai zhong",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "才不"
+      ],
+      "英文": [
+        "as if!",
+        "by no means",
+        "yeah right!",
+        "definitely not"
+      ],
+      "pinyin": "cai bu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "才德"
+      ],
+      "英文": [
+        "talent and virtue"
+      ],
+      "pinyin": "cai de",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "才分"
+      ],
+      "英文": [
+        "gift",
+        "talent",
+        "ability"
+      ],
+      "pinyin": "cai fen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

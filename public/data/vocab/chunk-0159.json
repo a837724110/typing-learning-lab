@@ -1,0 +1,358 @@
+{
+  "words": [
+    {
+      "中文": [
+        "疤痕"
+      ],
+      "英文": [
+        "scar"
+      ],
+      "pinyin": "ba hen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "笆斗"
+      ],
+      "英文": [
+        "round-bottomed basket"
+      ],
+      "pinyin": "ba dou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "鲃鱼"
+      ],
+      "英文": [
+        "barbel"
+      ],
+      "pinyin": "ba yu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔除"
+      ],
+      "英文": [
+        "remove",
+        "pull out"
+      ],
+      "pinyin": "ba chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔掉"
+      ],
+      "英文": [
+        "pluck",
+        "unplug",
+        "pull off",
+        "pull out"
+      ],
+      "pinyin": "ba diao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔顶"
+      ],
+      "英文": [
+        "topping"
+      ],
+      "pinyin": "ba ding",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔高"
+      ],
+      "英文": [
+        "raise",
+        "overrate",
+        "outstanding",
+        "build up",
+        "stand out"
+      ],
+      "pinyin": "ba gao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔根"
+      ],
+      "英文": [
+        "uproot"
+      ],
+      "pinyin": "ba gen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔罐"
+      ],
+      "英文": [
+        "ventouse",
+        "fire cupping",
+        "cupping glass"
+      ],
+      "pinyin": "ba guan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔海"
+      ],
+      "英文": [
+        "elevation"
+      ],
+      "pinyin": "ba hai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拔河"
+      ],
+      "英文": [
+        "tug-of-war"
+      ],
+      "pinyin": "ba he",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拔尖"
+      ],
+      "英文": [
+        "top-notch"
+      ],
+      "pinyin": "ba jian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拔节"
+      ],
+      "英文": [
+        "jointing"
+      ],
+      "pinyin": "ba jie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔毛"
+      ],
+      "英文": [
+        "pluck",
+        "epilation",
+        "pull out hair"
+      ],
+      "pinyin": "ba mao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔锚"
+      ],
+      "英文": [
+        "weigh anchor"
+      ],
+      "pinyin": "ba mao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拔取"
+      ],
+      "英文": [
+        "pull",
+        "pluck",
+        "pick out",
+        "select and recruit"
+      ],
+      "pinyin": "ba qu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拔群"
+      ],
+      "英文": [
+        "outstanding",
+        "exceptionally good"
+      ],
+      "pinyin": "ba qun",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拔染"
+      ],
+      "英文": [
+        "discharge"
+      ],
+      "pinyin": "ba ran",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拔丝"
+      ],
+      "英文": [
+        "wire drawing",
+        "candied floss",
+        "spun sugar or toffee"
+      ],
+      "pinyin": "ba si",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "拔腿"
+      ],
+      "英文": [
+        "break into a run"
+      ],
+      "pinyin": "ba tui",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拔牙"
+      ],
+      "英文": [
+        "extract a tooth"
+      ],
+      "pinyin": "ba ya",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拔秧"
+      ],
+      "英文": [
+        "pull up seedlings"
+      ],
+      "pinyin": "ba yang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "拔营"
+      ],
+      "英文": [
+        "strike camp"
+      ],
+      "pinyin": "ba ying",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菝葜"
+      ],
+      "英文": [
+        "chinaroot"
+      ],
+      "pinyin": "ba qia",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "跋扈"
+      ],
+      "英文": [
+        "bossy",
+        "domineering"
+      ],
+      "pinyin": "ba hu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "跋涉"
+      ],
+      "英文": [
+        "trek",
+        "trudge"
+      ],
+      "pinyin": "ba she",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "把拔"
+      ],
+      "英文": [
+        "daddy"
+      ],
+      "pinyin": "ba ba",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "把柄"
+      ],
+      "英文": [
+        "handle"
+      ],
+      "pinyin": "ba bing",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "把持"
+      ],
+      "英文": [
+        "control",
+        "dominate",
+        "monopolize"
+      ],
+      "pinyin": "ba chi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "把舵"
+      ],
+      "英文": [
+        "steer",
+        "hold the helm",
+        "hold the rudder"
+      ],
+      "pinyin": "ba duo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

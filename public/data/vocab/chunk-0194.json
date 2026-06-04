@@ -1,0 +1,357 @@
+{
+  "words": [
+    {
+      "中文": [
+        "焙干"
+      ],
+      "英文": [
+        "roast",
+        "dry over a fire"
+      ],
+      "pinyin": "bei gan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "焙煎"
+      ],
+      "英文": [
+        "torrefy"
+      ],
+      "pinyin": "bei jian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "焙烤"
+      ],
+      "英文": [
+        "bake",
+        "kiln",
+        "roast"
+      ],
+      "pinyin": "bei kao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "焙烧"
+      ],
+      "英文": [
+        "bake",
+        "roast"
+      ],
+      "pinyin": "bei shao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "辈儿"
+      ],
+      "英文": [
+        "generation"
+      ],
+      "pinyin": "bei r",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辈分"
+      ],
+      "英文": [
+        "Taiwan pr."
+      ],
+      "pinyin": "bei fen",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辈子"
+      ],
+      "英文": [
+        "lifetime",
+        "all one's life"
+      ],
+      "pinyin": "bei zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "蓓蕾"
+      ],
+      "英文": [
+        "flower bud"
+      ],
+      "pinyin": "bei lei",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "奔窜"
+      ],
+      "英文": [
+        "scatter",
+        "flee helter-skelter",
+        "spread in all directions"
+      ],
+      "pinyin": "ben cuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "奔放"
+      ],
+      "英文": [
+        "untrammeled",
+        "bold and unrestrained"
+      ],
+      "pinyin": "ben fang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "奔赴"
+      ],
+      "英文": [
+        "rush to",
+        "hurry to"
+      ],
+      "pinyin": "ben fu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "奔流"
+      ],
+      "英文": [
+        "pour",
+        "racing current",
+        "flow at great speed"
+      ],
+      "pinyin": "ben liu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "奔马"
+      ],
+      "英文": [
+        "speeding horse"
+      ],
+      "pinyin": "ben ma",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "奔忙"
+      ],
+      "英文": [
+        "bustle about",
+        "be busy rushing about"
+      ],
+      "pinyin": "ben mang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "奔命"
+      ],
+      "英文": [
+        "be kept on the run",
+        "rush about on errands"
+      ],
+      "pinyin": "ben ming",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "奔跑"
+      ],
+      "英文": [
+        "run"
+      ],
+      "pinyin": "ben pao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "奔三"
+      ],
+      "英文": [
+        "be pushing 30"
+      ],
+      "pinyin": "ben san",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "奔四"
+      ],
+      "英文": [
+        "be pushing 40"
+      ],
+      "pinyin": "ben si",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "奔逃"
+      ],
+      "英文": [
+        "flee",
+        "run away"
+      ],
+      "pinyin": "ben tao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "奔腾"
+      ],
+      "英文": [
+        "Pentium"
+      ],
+      "pinyin": "ben teng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "奔头"
+      ],
+      "英文": [
+        "prospect",
+        "sth to strive for"
+      ],
+      "pinyin": "ben tou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "奔泻"
+      ],
+      "英文": [
+        "rush down",
+        "pour down"
+      ],
+      "pinyin": "ben xie",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "奔月"
+      ],
+      "英文": [
+        "fly to the moon"
+      ],
+      "pinyin": "ben yue",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "奔走"
+      ],
+      "英文": [
+        "run",
+        "rush about",
+        "be on the go"
+      ],
+      "pinyin": "ben zou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "贲门"
+      ],
+      "英文": [
+        "cardia"
+      ],
+      "pinyin": "ben men",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本报"
+      ],
+      "英文": [
+        "this newspaper"
+      ],
+      "pinyin": "ben bao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本本"
+      ],
+      "英文": [
+        "laptop",
+        "notebook computer"
+      ],
+      "pinyin": "ben ben",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本币"
+      ],
+      "英文": [
+        "local currency",
+        "our own currency",
+        "abbr. for 本位貨幣|本位货币"
+      ],
+      "pinyin": "ben bi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本部"
+      ],
+      "英文": [
+        "headquarters",
+        "head office"
+      ],
+      "pinyin": "ben bu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本埠"
+      ],
+      "英文": [
+        "this city",
+        "this town"
+      ],
+      "pinyin": "ben bu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    }
+  ]
+}

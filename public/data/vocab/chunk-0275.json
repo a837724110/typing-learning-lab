@@ -1,0 +1,345 @@
+{
+  "words": [
+    {
+      "中文": [
+        "车篮"
+      ],
+      "英文": [
+        "bicycle basket"
+      ],
+      "pinyin": "che lan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车辆"
+      ],
+      "英文": [
+        "vehicle"
+      ],
+      "pinyin": "che liang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车铃"
+      ],
+      "英文": [
+        "bicycle bell"
+      ],
+      "pinyin": "che ling",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车流"
+      ],
+      "英文": [
+        "traffic",
+        "rate of traffic flow"
+      ],
+      "pinyin": "che liu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车龙"
+      ],
+      "英文": [
+        "tram"
+      ],
+      "pinyin": "che long",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车轮"
+      ],
+      "英文": [
+        "wheel"
+      ],
+      "pinyin": "che lun",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车马"
+      ],
+      "英文": [
+        "vehicles and horses"
+      ],
+      "pinyin": "che ma",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "车门"
+      ],
+      "英文": [
+        "car door"
+      ],
+      "pinyin": "che men",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车模"
+      ],
+      "英文": [
+        "model car",
+        "auto show model"
+      ],
+      "pinyin": "che mo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车牌"
+      ],
+      "英文": [
+        "vehicle license plate"
+      ],
+      "pinyin": "che pai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "车皮"
+      ],
+      "英文": [
+        "wagon",
+        "freight car"
+      ],
+      "pinyin": "che pi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车票"
+      ],
+      "英文": [
+        "ticket"
+      ],
+      "pinyin": "che piao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车钱"
+      ],
+      "英文": [
+        "fare",
+        "transport costs"
+      ],
+      "pinyin": "che qian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车手"
+      ],
+      "英文": [
+        "racing driver ; rider"
+      ],
+      "pinyin": "che shou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "车速"
+      ],
+      "英文": [
+        "vehicle speed"
+      ],
+      "pinyin": "che su",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车胎"
+      ],
+      "英文": [
+        "tire"
+      ],
+      "pinyin": "che tai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车条"
+      ],
+      "英文": [
+        "spoke"
+      ],
+      "pinyin": "che tiao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车贴"
+      ],
+      "英文": [
+        "car allowance"
+      ],
+      "pinyin": "che tie",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车位"
+      ],
+      "英文": [
+        "parking spot",
+        "garage place",
+        "stand for taxi",
+        "unloading point"
+      ],
+      "pinyin": "che wei",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车险"
+      ],
+      "英文": [
+        "auto insurance"
+      ],
+      "pinyin": "che xian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车行"
+      ],
+      "英文": [
+        "garage",
+        "taxi company",
+        "car dealership",
+        "car-related business"
+      ],
+      "pinyin": "che hang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车型"
+      ],
+      "英文": [
+        "vehicle model"
+      ],
+      "pinyin": "che xing",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车闸"
+      ],
+      "英文": [
+        "brake"
+      ],
+      "pinyin": "che zha",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车展"
+      ],
+      "英文": [
+        "auto show; motor show"
+      ],
+      "pinyin": "che zhan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "车站"
+      ],
+      "英文": [
+        "bus stop",
+        "rail station"
+      ],
+      "pinyin": "che zhan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "车照"
+      ],
+      "英文": [
+        "vehicle license"
+      ],
+      "pinyin": "che zhao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "车辙"
+      ],
+      "英文": [
+        "wheel rut; vehicle track"
+      ],
+      "pinyin": "che zhe",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "车震"
+      ],
+      "英文": [
+        "have car sex"
+      ],
+      "pinyin": "che zhen",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "车轴"
+      ],
+      "英文": [
+        "axle"
+      ],
+      "pinyin": "che zhou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "车主"
+      ],
+      "英文": [
+        "vehicle owner"
+      ],
+      "pinyin": "che zhu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "words": [
+    {
+      "中文": [
+        "毕业"
+      ],
+      "英文": [
+        "graduate",
+        "graduation",
+        "finish school"
+      ],
+      "pinyin": "bì yè",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "标准"
+      ],
+      "英文": [
+        "norm",
+        "standard",
+        "criterion"
+      ],
+      "pinyin": "biāo zhǔn",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "表达"
+      ],
+      "英文": [
+        "voice",
+        "convey",
+        "express"
+      ],
+      "pinyin": "biǎo dá",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "表格"
+      ],
+      "英文": [
+        "form",
+        "table"
+      ],
+      "pinyin": "biǎo gé",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "表扬"
+      ],
+      "英文": [
+        "praise",
+        "commend"
+      ],
+      "pinyin": "biǎo yáng",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "饼干"
+      ],
+      "英文": [
+        "cookie",
+        "biscuit",
+        "cracker"
+      ],
+      "pinyin": "bǐng gān",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "并且"
+      ],
+      "英文": [
+        "and",
+        "besides",
+        "moreover",
+        "furthermore",
+        "in addition"
+      ],
+      "pinyin": "bìng qiě",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "博士"
+      ],
+      "英文": [
+        "Ph.D.",
+        "doctor",
+        "court academician"
+      ],
+      "pinyin": "bó shì",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "不但"
+      ],
+      "英文": [
+        "not only"
+      ],
+      "pinyin": "bù dàn",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "不过"
+      ],
+      "英文": [
+        "but",
+        "only",
+        "merely",
+        "anyway",
+        "however"
+      ],
+      "pinyin": "bù guò",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "不得不"
+      ],
+      "英文": [
+        "have to",
+        "cannot but",
+        "can't avoid",
+        "can't help it"
+      ],
+      "pinyin": "bù dé bù",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "不管"
+      ],
+      "英文": [
+        "how)",
+        "no matter",
+        "regardless of",
+        "no matter (what"
+      ],
+      "pinyin": "bù guǎn",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "不仅"
+      ],
+      "英文": [
+        "not only",
+        "not just but also"
+      ],
+      "pinyin": "bù jǐn",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "部分"
+      ],
+      "英文": [
+        "part",
+        "share",
+        "piece",
+        "section"
+      ],
+      "pinyin": "bù fèn",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "材料"
+      ],
+      "英文": [
+        "data",
+        "stuff",
+        "makings",
+        "material"
+      ],
+      "pinyin": "cái liào",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "参观"
+      ],
+      "英文": [
+        "tour",
+        "visit",
+        "look around"
+      ],
+      "pinyin": "cān guān",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差不多"
+      ],
+      "英文": [
+        "almost",
+        "nearly",
+        "not bad",
+        "good enough",
+        "more or less"
+      ],
+      "pinyin": "chà bu duō",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "长城"
+      ],
+      "英文": [
+        "the Great Wall"
+      ],
+      "pinyin": "Cháng chéng",
+      "level": "HSK 4",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "长江"
+      ],
+      "英文": [
+        "Yangtze River",
+        "or Chang Jiang"
+      ],
+      "pinyin": "Cháng Jiāng",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "超过"
+      ],
+      "英文": [
+        "exceed",
+        "surpass",
+        "outstrip"
+      ],
+      "pinyin": "chāo guò",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "乘坐"
+      ],
+      "英文": [
+        "ride"
+      ],
+      "pinyin": "chéng zuò",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "成功"
+      ],
+      "英文": [
+        "success",
+        "succeed"
+      ],
+      "pinyin": "chéng gōng",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "成熟"
+      ],
+      "英文": [
+        "ripe",
+        "ripen",
+        "mature",
+        "mature",
+        "Taiwan pr."
+      ],
+      "pinyin": "chéng shú",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "成为"
+      ],
+      "英文": [
+        "become",
+        "turn into"
+      ],
+      "pinyin": "chéng wéi",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "诚实"
+      ],
+      "英文": [
+        "honest",
+        "honesty",
+        "truthful",
+        "honorable"
+      ],
+      "pinyin": "chéng shí",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "吃惊"
+      ],
+      "英文": [
+        "be amazed",
+        "be shocked",
+        "be startled"
+      ],
+      "pinyin": "chī jīng",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "重新"
+      ],
+      "英文": [
+        "re-",
+        "again",
+        "once more"
+      ],
+      "pinyin": "chóng xīn",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "抽烟"
+      ],
+      "英文": [
+        "tobacco)",
+        "smoke (a cigarette"
+      ],
+      "pinyin": "chōu yān",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "出发"
+      ],
+      "英文": [
+        "set off",
+        "start out"
+      ],
+      "pinyin": "chū fā",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "出生"
+      ],
+      "英文": [
+        "be born"
+      ],
+      "pinyin": "chū shēng",
+      "level": "HSK 4",
+      "难度": "中年级"
+    }
+  ]
+}

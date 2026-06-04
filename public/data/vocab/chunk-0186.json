@@ -1,0 +1,356 @@
+{
+  "words": [
+    {
+      "中文": [
+        "暴乱"
+      ],
+      "英文": [
+        "riot",
+        "revolt",
+        "rebellion"
+      ],
+      "pinyin": "bao luan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暴漫"
+      ],
+      "英文": [
+        "rage comic"
+      ],
+      "pinyin": "bao man",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暴民"
+      ],
+      "英文": [
+        "a mob of people"
+      ],
+      "pinyin": "bao min",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暴怒"
+      ],
+      "英文": [
+        "rage violently",
+        "fly into a rage"
+      ],
+      "pinyin": "bao nu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暴虐"
+      ],
+      "英文": [
+        "brutal",
+        "tyrannical"
+      ],
+      "pinyin": "bao nüe",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暴胖"
+      ],
+      "英文": [
+        "gain weight dramatically"
+      ],
+      "pinyin": "bao pang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暴热"
+      ],
+      "英文": [
+        "trend",
+        "sudden heat wave",
+        "get popular quickly"
+      ],
+      "pinyin": "bao re",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暴晒"
+      ],
+      "英文": [
+        "scorch"
+      ],
+      "pinyin": "bao shai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暴食"
+      ],
+      "英文": [
+        "binge",
+        "eat too much"
+      ],
+      "pinyin": "bao shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暴瘦"
+      ],
+      "英文": [
+        "lose weight dramatically"
+      ],
+      "pinyin": "bao shou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暴死"
+      ],
+      "英文": [
+        "die suddenly"
+      ],
+      "pinyin": "bao si",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暴徒"
+      ],
+      "英文": [
+        "thug",
+        "bandit",
+        "ruffian"
+      ],
+      "pinyin": "bao tu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暴行"
+      ],
+      "英文": [
+        "outrage",
+        "atrocity",
+        "savage act"
+      ],
+      "pinyin": "bao xing",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暴牙"
+      ],
+      "英文": [
+        "bucktooth"
+      ],
+      "pinyin": "bao ya",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暴雨"
+      ],
+      "英文": [
+        "rainstorm",
+        "torrential rain"
+      ],
+      "pinyin": "bao yu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暴躁"
+      ],
+      "英文": [
+        "irascible; irritable"
+      ],
+      "pinyin": "bao zao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暴涨"
+      ],
+      "英文": [
+        "increase sharply",
+        "rise dramatically"
+      ],
+      "pinyin": "bao zhang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暴政"
+      ],
+      "英文": [
+        "tyranny",
+        "despotic rule"
+      ],
+      "pinyin": "bao zheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暴走"
+      ],
+      "英文": [
+        "berserk",
+        "out of control",
+        "go for a long walk"
+      ],
+      "pinyin": "bao zou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "爆吧"
+      ],
+      "英文": [
+        "spam flooding"
+      ],
+      "pinyin": "bao ba",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "爆表"
+      ],
+      "英文": [
+        "extreme",
+        "off the charts"
+      ],
+      "pinyin": "bao biao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "爆舱"
+      ],
+      "英文": [
+        "run out of cargo space"
+      ],
+      "pinyin": "bao cang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "爆炒"
+      ],
+      "英文": [
+        "conduct a media blitz"
+      ],
+      "pinyin": "bao chao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "爆出"
+      ],
+      "英文": [
+        "break",
+        "burst out",
+        "appear unexpectedly"
+      ],
+      "pinyin": "bao chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "爆弹"
+      ],
+      "英文": [
+        "bomb"
+      ],
+      "pinyin": "bao dan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "爆痘"
+      ],
+      "英文": [
+        "break out with acne"
+      ],
+      "pinyin": "bao dou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "爆肚"
+      ],
+      "英文": [
+        "deep fried tripe"
+      ],
+      "pinyin": "bao du",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "爆管"
+      ],
+      "英文": [
+        "squib",
+        "cartridge igniter"
+      ],
+      "pinyin": "bao guan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "爆光"
+      ],
+      "英文": [
+        "public exposure",
+        "photographic exposure"
+      ],
+      "pinyin": "bao guang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "爆红"
+      ],
+      "英文": [
+        "be a big hit",
+        "be hugely popular"
+      ],
+      "pinyin": "bao hong",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

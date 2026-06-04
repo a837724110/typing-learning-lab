@@ -1,0 +1,345 @@
+{
+  "words": [
+    {
+      "中文": [
+        "词讼"
+      ],
+      "英文": [
+        "lawsuit",
+        "legal case"
+      ],
+      "pinyin": "ci song",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词素"
+      ],
+      "英文": [
+        "morpheme"
+      ],
+      "pinyin": "ci su",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词条"
+      ],
+      "英文": [
+        "entry"
+      ],
+      "pinyin": "ci tiao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词头"
+      ],
+      "英文": [
+        "prefix",
+        "headword"
+      ],
+      "pinyin": "ci tou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词尾"
+      ],
+      "英文": [
+        "suffix"
+      ],
+      "pinyin": "ci wei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词位"
+      ],
+      "英文": [
+        "lexeme"
+      ],
+      "pinyin": "ci wei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词项"
+      ],
+      "英文": [
+        "lexical item"
+      ],
+      "pinyin": "ci xiang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词形"
+      ],
+      "英文": [
+        "morphology",
+        "form of words"
+      ],
+      "pinyin": "ci xing",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词性"
+      ],
+      "英文": [
+        "part of speech",
+        "lexical category"
+      ],
+      "pinyin": "ci xing",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "词序"
+      ],
+      "英文": [
+        "word order"
+      ],
+      "pinyin": "ci xu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词眼"
+      ],
+      "英文": [
+        "key word"
+      ],
+      "pinyin": "ci yan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词义"
+      ],
+      "英文": [
+        "meaning of a word"
+      ],
+      "pinyin": "ci yi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "词意"
+      ],
+      "英文": [
+        "sense",
+        "meaning of word"
+      ],
+      "pinyin": "ci yi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词源"
+      ],
+      "英文": [
+        "etymology",
+        "origin of a word"
+      ],
+      "pinyin": "ci yuan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词藻"
+      ],
+      "英文": [
+        "rhetoric",
+        "flowery language"
+      ],
+      "pinyin": "ci zao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词缀"
+      ],
+      "英文": [
+        "affix"
+      ],
+      "pinyin": "ci zhui",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词族"
+      ],
+      "英文": [
+        "word family"
+      ],
+      "pinyin": "ci zu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词组"
+      ],
+      "英文": [
+        "phrase"
+      ],
+      "pinyin": "ci zu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "祠庙"
+      ],
+      "英文": [
+        "ancestral hall"
+      ],
+      "pinyin": "ci miao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "祠墓"
+      ],
+      "英文": [
+        "memorial hall and tomb"
+      ],
+      "pinyin": "ci mu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "祠堂"
+      ],
+      "英文": [
+        "memorial hall",
+        "ancestral hall"
+      ],
+      "pinyin": "ci tang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茨冈"
+      ],
+      "英文": [
+        "gypsy",
+        "tzigane"
+      ],
+      "pinyin": "ci gang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茨菰"
+      ],
+      "英文": [
+        "arrowhead"
+      ],
+      "pinyin": "ci gu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "瓷瓶"
+      ],
+      "英文": [
+        "porcelain bottle"
+      ],
+      "pinyin": "ci ping",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "瓷器"
+      ],
+      "英文": [
+        "chinaware",
+        "porcelain"
+      ],
+      "pinyin": "ci qi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "瓷实"
+      ],
+      "英文": [
+        "firm",
+        "robust"
+      ],
+      "pinyin": "ci shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "瓷碗"
+      ],
+      "英文": [
+        "porcelain bowl"
+      ],
+      "pinyin": "ci wan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "瓷釉"
+      ],
+      "英文": [
+        "porcelain glaze"
+      ],
+      "pinyin": "ci you",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "瓷砖"
+      ],
+      "英文": [
+        "ceramic tile"
+      ],
+      "pinyin": "ci zhuan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "慈霭"
+      ],
+      "英文": [
+        "kindly and amiable"
+      ],
+      "pinyin": "ci ai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

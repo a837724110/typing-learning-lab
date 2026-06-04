@@ -1,0 +1,375 @@
+{
+  "words": [
+    {
+      "中文": [
+        "朋友"
+      ],
+      "英文": [
+        "friend"
+      ],
+      "pinyin": "péng you",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "漂亮"
+      ],
+      "英文": [
+        "pretty",
+        "beautiful"
+      ],
+      "pinyin": "piào liang",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "苹果"
+      ],
+      "英文": [
+        "apple"
+      ],
+      "pinyin": "píng guǒ",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "前面"
+      ],
+      "英文": [
+        "ahead",
+        "above",
+        "preceding",
+        "in front"
+      ],
+      "pinyin": "qián miàn",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "认识"
+      ],
+      "英文": [
+        "know",
+        "recognize",
+        "knowledge",
+        "awareness",
+        "cognition"
+      ],
+      "pinyin": "rèn shi",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "商店"
+      ],
+      "英文": [
+        "shop",
+        "store"
+      ],
+      "pinyin": "shāng diàn",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "上午"
+      ],
+      "英文": [
+        "morning"
+      ],
+      "pinyin": "shàng wǔ",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "什么"
+      ],
+      "英文": [
+        "who?",
+        "what?",
+        "anything",
+        "something"
+      ],
+      "pinyin": "shén me",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "时候"
+      ],
+      "英文": [
+        "time",
+        "moment",
+        "period",
+        "length of time"
+      ],
+      "pinyin": "shí hou",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "水果"
+      ],
+      "英文": [
+        "fruit"
+      ],
+      "pinyin": "shuǐ guǒ",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "睡觉"
+      ],
+      "英文": [
+        "sleep",
+        "go to bed"
+      ],
+      "pinyin": "shuì jiào",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "说话"
+      ],
+      "英文": [
+        "say",
+        "talk",
+        "talk",
+        "word",
+        "speak"
+      ],
+      "pinyin": "shuō huà",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "天气"
+      ],
+      "英文": [
+        "weather"
+      ],
+      "pinyin": "tiān qì",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "同学"
+      ],
+      "英文": [
+        "classmate",
+        "fellow student",
+        "study at the same school"
+      ],
+      "pinyin": "tóng xué",
+      "level": "HSK 1",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "我们"
+      ],
+      "英文": [
+        "we",
+        "us",
+        "our",
+        "ourselves"
+      ],
+      "pinyin": "wǒ men",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "喜欢"
+      ],
+      "英文": [
+        "like",
+        "be fond of"
+      ],
+      "pinyin": "xǐ huan",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "下午"
+      ],
+      "英文": [
+        "p.m.",
+        "afternoon"
+      ],
+      "pinyin": "xià wǔ",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "下雨"
+      ],
+      "英文": [
+        "rain",
+        "rainy"
+      ],
+      "pinyin": "xià yǔ",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "先生"
+      ],
+      "英文": [
+        "doctor",
+        "teacher",
+        "husband"
+      ],
+      "pinyin": "xiān sheng",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "现在"
+      ],
+      "英文": [
+        "now",
+        "modern",
+        "current",
+        "nowadays",
+        "at present"
+      ],
+      "pinyin": "xiàn zài",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "小姐"
+      ],
+      "英文": [
+        "miss",
+        "prostitute",
+        "young lady"
+      ],
+      "pinyin": "xiǎo jie",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "谢谢"
+      ],
+      "英文": [
+        "thank",
+        "thanks"
+      ],
+      "pinyin": "xiè xie",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "星期"
+      ],
+      "英文": [
+        "week",
+        "Sunday",
+        "day of the week"
+      ],
+      "pinyin": "xīng qī",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "学生"
+      ],
+      "英文": [
+        "student",
+        "schoolchild"
+      ],
+      "pinyin": "xué sheng",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "学习"
+      ],
+      "英文": [
+        "learn",
+        "study"
+      ],
+      "pinyin": "xué xí",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "学校"
+      ],
+      "英文": [
+        "school"
+      ],
+      "pinyin": "xué xiào",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "衣服"
+      ],
+      "英文": [
+        "clothes"
+      ],
+      "pinyin": "yī fu",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "医生"
+      ],
+      "英文": [
+        "doctor"
+      ],
+      "pinyin": "yī shēng",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "医院"
+      ],
+      "英文": [
+        "hospital"
+      ],
+      "pinyin": "yī yuàn",
+      "level": "HSK 1",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "椅子"
+      ],
+      "英文": [
+        "chair"
+      ],
+      "pinyin": "yǐ zi",
+      "level": "HSK 1",
+      "难度": "低年级"
+    }
+  ]
+}

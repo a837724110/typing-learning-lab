@@ -1,0 +1,378 @@
+{
+  "words": [
+    {
+      "中文": [
+        "偏见"
+      ],
+      "英文": [
+        "prejudice"
+      ],
+      "pinyin": "piān jiàn",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "偏僻"
+      ],
+      "英文": [
+        "remote",
+        "desolate",
+        "far from the city"
+      ],
+      "pinyin": "piān pì",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "偏偏"
+      ],
+      "英文": [
+        "unfortunately",
+        "against expectations"
+      ],
+      "pinyin": "piān piān",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "片断"
+      ],
+      "英文": [
+        "section",
+        "segment",
+        "fragment"
+      ],
+      "pinyin": "piàn duàn",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "片刻"
+      ],
+      "英文": [
+        "a moment",
+        "short period of time"
+      ],
+      "pinyin": "piàn kè",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "飘扬"
+      ],
+      "英文": [
+        "fly",
+        "wave",
+        "flutter"
+      ],
+      "pinyin": "piāo yáng",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "漂浮"
+      ],
+      "英文": [
+        "rove",
+        "float",
+        "hover",
+        "showy",
+        "superficial"
+      ],
+      "pinyin": "piāo fú",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拼搏"
+      ],
+      "英文": [
+        "wrestle",
+        "struggle"
+      ],
+      "pinyin": "pīn bó",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "拼命"
+      ],
+      "英文": [
+        "at all costs",
+        "do one's utmost",
+        "with all one's might"
+      ],
+      "pinyin": "pīn mìng",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "频繁"
+      ],
+      "英文": [
+        "often",
+        "frequently"
+      ],
+      "pinyin": "pín fán",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "频率"
+      ],
+      "英文": [
+        "frequency"
+      ],
+      "pinyin": "pín lǜ",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "贫乏"
+      ],
+      "英文": [
+        "lack",
+        "incomplete"
+      ],
+      "pinyin": "pín fá",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "贫困"
+      ],
+      "英文": [
+        "poverty",
+        "impoverished"
+      ],
+      "pinyin": "pín kùn",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "品尝"
+      ],
+      "英文": [
+        "sample",
+        "taste a small amount"
+      ],
+      "pinyin": "pǐn cháng",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "品德"
+      ],
+      "英文": [
+        "moral character"
+      ],
+      "pinyin": "pǐn dé",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "品行"
+      ],
+      "英文": [
+        "behavior",
+        "moral conduct"
+      ],
+      "pinyin": "pǐn xíng",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "品质"
+      ],
+      "英文": [
+        "quality"
+      ],
+      "pinyin": "pǐn zhì",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "平凡"
+      ],
+      "英文": [
+        "ordinary",
+        "mediocre",
+        "commonplace"
+      ],
+      "pinyin": "píng fán",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "平面"
+      ],
+      "英文": [
+        "plane",
+        "print media"
+      ],
+      "pinyin": "píng miàn",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "平坦"
+      ],
+      "英文": [
+        "even",
+        "flat",
+        "level",
+        "smooth"
+      ],
+      "pinyin": "píng tǎn",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "平行"
+      ],
+      "英文": [
+        "parallel",
+        "simultaneous",
+        "of equal rank"
+      ],
+      "pinyin": "píng xíng",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "平原"
+      ],
+      "英文": [
+        "field",
+        "plain"
+      ],
+      "pinyin": "píng yuán",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "评估"
+      ],
+      "英文": [
+        "assess",
+        "evaluate",
+        "assessment",
+        "evaluation"
+      ],
+      "pinyin": "píng gū",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "评论"
+      ],
+      "英文": [
+        "discuss",
+        "comment",
+        "commentary",
+        "comment on"
+      ],
+      "pinyin": "píng lùn",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "屏障"
+      ],
+      "英文": [
+        "protective screen"
+      ],
+      "pinyin": "píng zhàng",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "破例"
+      ],
+      "英文": [
+        "make an exception"
+      ],
+      "pinyin": "pò lì",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "迫不及待"
+      ],
+      "英文": [
+        "impatient ; in a hurry"
+      ],
+      "pinyin": "pò bù jí dài",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "迫害"
+      ],
+      "英文": [
+        "persecute",
+        "persecution"
+      ],
+      "pinyin": "pò hài",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "魄力"
+      ],
+      "英文": [
+        "drive",
+        "daring",
+        "courage",
+        "boldness",
+        "resolution"
+      ],
+      "pinyin": "pò lì",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "普及"
+      ],
+      "英文": [
+        "popular",
+        "universal",
+        "pervasive",
+        "popularize",
+        "ubiquitous"
+      ],
+      "pinyin": "pǔ jí",
+      "level": "HSK 6",
+      "难度": "低年级"
+    }
+  ]
+}

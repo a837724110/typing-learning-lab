@@ -1,0 +1,362 @@
+{
+  "words": [
+    {
+      "中文": [
+        "茶匙"
+      ],
+      "英文": [
+        "teaspoon"
+      ],
+      "pinyin": "cha chi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶树"
+      ],
+      "英文": [
+        "tea tree",
+        "Camellia sinensis"
+      ],
+      "pinyin": "cha shu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶隼"
+      ],
+      "英文": [
+        "kestrel",
+        "common Eurasian falcon"
+      ],
+      "pinyin": "cha sun",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶碗"
+      ],
+      "英文": [
+        "teacup"
+      ],
+      "pinyin": "cha wan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶锈"
+      ],
+      "英文": [
+        "tea stain"
+      ],
+      "pinyin": "cha xiu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶叙"
+      ],
+      "英文": [
+        "take tea and chat"
+      ],
+      "pinyin": "cha xu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "茶叶"
+      ],
+      "英文": [
+        "tea",
+        "tea leaves"
+      ],
+      "pinyin": "cha ye",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶艺"
+      ],
+      "英文": [
+        "the art of tea"
+      ],
+      "pinyin": "cha yi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "茶砖"
+      ],
+      "英文": [
+        "tea brick"
+      ],
+      "pinyin": "cha zhuan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶庄"
+      ],
+      "英文": [
+        "tea shop"
+      ],
+      "pinyin": "cha zhuang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶座"
+      ],
+      "英文": [
+        "teahouse",
+        "tea-stall with seats"
+      ],
+      "pinyin": "cha zuo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "察察"
+      ],
+      "英文": [
+        "clean",
+        "spotless"
+      ],
+      "pinyin": "cha cha",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "察觉"
+      ],
+      "英文": [
+        "sense",
+        "detect",
+        "perceive",
+        "become aware of"
+      ],
+      "pinyin": "cha jue",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "察看"
+      ],
+      "英文": [
+        "watch",
+        "look carefully at"
+      ],
+      "pinyin": "cha kan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "察纳"
+      ],
+      "英文": [
+        "investigate and accept"
+      ],
+      "pinyin": "cha na",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "察验"
+      ],
+      "英文": [
+        "examine"
+      ],
+      "pinyin": "cha yan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "岔道"
+      ],
+      "英文": [
+        "byway",
+        "side road"
+      ],
+      "pinyin": "cha dao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "岔调"
+      ],
+      "英文": [
+        "husky",
+        "hoarse",
+        "affected",
+        "go off-key"
+      ],
+      "pinyin": "cha diao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "岔开"
+      ],
+      "英文": [
+        "change",
+        "diverge",
+        "branch off the road"
+      ],
+      "pinyin": "cha kai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "岔口"
+      ],
+      "英文": [
+        "junction",
+        "fork in road"
+      ],
+      "pinyin": "cha kou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "岔流"
+      ],
+      "英文": [
+        "branch stream"
+      ],
+      "pinyin": "cha liu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "岔路"
+      ],
+      "英文": [
+        "fork in the road"
+      ],
+      "pinyin": "cha lu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "岔子"
+      ],
+      "英文": [
+        "hiccup",
+        "setback",
+        "accident",
+        "branch road"
+      ],
+      "pinyin": "cha zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "姹女"
+      ],
+      "英文": [
+        "mercury",
+        "beautiful girl"
+      ],
+      "pinyin": "cha nü",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差池"
+      ],
+      "英文": [
+        "error",
+        "mishap",
+        "mistake"
+      ],
+      "pinyin": "cha chi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差错"
+      ],
+      "英文": [
+        "accident; mishap"
+      ],
+      "pinyin": "cha cuo",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "差点"
+      ],
+      "英文": [
+        "almost",
+        "nearly"
+      ],
+      "pinyin": "cha dian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差讹"
+      ],
+      "英文": [
+        "error",
+        "mistake"
+      ],
+      "pinyin": "cha e",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差额"
+      ],
+      "英文": [
+        "balance",
+        "difference",
+        "discrepancy"
+      ],
+      "pinyin": "cha e",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "差分"
+      ],
+      "英文": [
+        "increment",
+        "difference",
+        "differential"
+      ],
+      "pinyin": "cha fen",
+      "level": "CEDICT",
+      "难度": "中年级"
+    }
+  ]
+}

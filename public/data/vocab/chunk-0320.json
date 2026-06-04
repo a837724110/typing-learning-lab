@@ -1,0 +1,354 @@
+{
+  "words": [
+    {
+      "中文": [
+        "蠢事"
+      ],
+      "英文": [
+        "folly"
+      ],
+      "pinyin": "chun shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "蠢猪"
+      ],
+      "英文": [
+        "idiot",
+        "stupid swine"
+      ],
+      "pinyin": "chun zhu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "戳穿"
+      ],
+      "英文": [
+        "puncture",
+        "lay bear or expose"
+      ],
+      "pinyin": "chuo chuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "戳搭"
+      ],
+      "英文": [
+        "jab",
+        "knock"
+      ],
+      "pinyin": "chuo da",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "戳儿"
+      ],
+      "英文": [
+        "seal",
+        "stamp"
+      ],
+      "pinyin": "chuo r",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "戳咕"
+      ],
+      "英文": [
+        "incite secretly",
+        "stir up behind sb's back"
+      ],
+      "pinyin": "chuo gu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "戳祸"
+      ],
+      "英文": [
+        "stir up trouble"
+      ],
+      "pinyin": "chuo huo",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "戳记"
+      ],
+      "英文": [
+        "seal",
+        "stamp"
+      ],
+      "pinyin": "chuo ji",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "戳破"
+      ],
+      "英文": [
+        "pierce",
+        "destroy",
+        "puncture"
+      ],
+      "pinyin": "chuo po",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "戳子"
+      ],
+      "英文": [
+        "seal",
+        "stamp"
+      ],
+      "pinyin": "chuo zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "绰号"
+      ],
+      "英文": [
+        "nickname"
+      ],
+      "pinyin": "chuo hao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "绰名"
+      ],
+      "英文": [
+        "nickname"
+      ],
+      "pinyin": "chuo ming",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "绰约"
+      ],
+      "英文": [
+        "graceful; charming"
+      ],
+      "pinyin": "chuo yue",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辍笔"
+      ],
+      "英文": [
+        "stop writing or painting",
+        "leave off writing midway"
+      ],
+      "pinyin": "chuo bi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辍耕"
+      ],
+      "英文": [
+        "stop plowing"
+      ],
+      "pinyin": "chuo geng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辍工"
+      ],
+      "英文": [
+        "stop work"
+      ],
+      "pinyin": "chuo gong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辍学"
+      ],
+      "英文": [
+        "drop out of school",
+        "leave off studying",
+        "interrupt one's studies"
+      ],
+      "pinyin": "chuo xue",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辍演"
+      ],
+      "英文": [
+        "interrupt a stage run",
+        "stop performing a play"
+      ],
+      "pinyin": "chuo yan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辍业"
+      ],
+      "英文": [
+        "give up work",
+        "give up one's profession"
+      ],
+      "pinyin": "chuo ye",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辍止"
+      ],
+      "英文": [
+        "stop",
+        "leave off"
+      ],
+      "pinyin": "chuo zhi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词法"
+      ],
+      "英文": [
+        "morphology"
+      ],
+      "pinyin": "ci fa",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词干"
+      ],
+      "英文": [
+        "word stem"
+      ],
+      "pinyin": "ci gan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词根"
+      ],
+      "英文": [
+        "root"
+      ],
+      "pinyin": "ci gen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词翰"
+      ],
+      "英文": [
+        "book",
+        "penned words",
+        "written composition"
+      ],
+      "pinyin": "ci han",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词句"
+      ],
+      "英文": [
+        "words and sentences"
+      ],
+      "pinyin": "ci ju",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "词库"
+      ],
+      "英文": [
+        "lexicon",
+        "word stock"
+      ],
+      "pinyin": "ci ku",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词类"
+      ],
+      "英文": [
+        "word class",
+        "part of speech",
+        "lexical category"
+      ],
+      "pinyin": "ci lei",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词目"
+      ],
+      "英文": [
+        "headword"
+      ],
+      "pinyin": "ci mu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "词频"
+      ],
+      "英文": [
+        "word frequency"
+      ],
+      "pinyin": "ci pin",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "词人"
+      ],
+      "英文": [
+        "writer of 詞|词"
+      ],
+      "pinyin": "ci ren",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

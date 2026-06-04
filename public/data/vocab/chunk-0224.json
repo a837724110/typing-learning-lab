@@ -1,0 +1,355 @@
+{
+  "words": [
+    {
+      "中文": [
+        "并纱"
+      ],
+      "英文": [
+        "doubling"
+      ],
+      "pinyin": "bing sha",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "并条"
+      ],
+      "英文": [
+        "drawing"
+      ],
+      "pinyin": "bing tiao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "并吞"
+      ],
+      "英文": [
+        "annex",
+        "merge",
+        "swallow up"
+      ],
+      "pinyin": "bing tun",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "并行"
+      ],
+      "英文": [
+        "side by side",
+        "proceed in parallel"
+      ],
+      "pinyin": "bing xing",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "并臻"
+      ],
+      "英文": [
+        "arrive simultaneously"
+      ],
+      "pinyin": "bing zhen",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "并坐"
+      ],
+      "英文": [
+        "sit together"
+      ],
+      "pinyin": "bing zuo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病案"
+      ],
+      "英文": [
+        "medical record"
+      ],
+      "pinyin": "bing an",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病变"
+      ],
+      "英文": [
+        "lesion",
+        "diseased",
+        "pathological changes"
+      ],
+      "pinyin": "bing bian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病残"
+      ],
+      "英文": [
+        "invalid",
+        "disability",
+        "sick or disabled"
+      ],
+      "pinyin": "bing can",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病程"
+      ],
+      "英文": [
+        "course of disease"
+      ],
+      "pinyin": "bing cheng",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病床"
+      ],
+      "英文": [
+        "sickbed",
+        "hospital bed"
+      ],
+      "pinyin": "bing chuang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病倒"
+      ],
+      "英文": [
+        "fall ill"
+      ],
+      "pinyin": "bing dao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病房"
+      ],
+      "英文": [
+        "ward",
+        "sickroom"
+      ],
+      "pinyin": "bing fang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病夫"
+      ],
+      "英文": [
+        "sick man"
+      ],
+      "pinyin": "bing fu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病根"
+      ],
+      "英文": [
+        "an old complaint"
+      ],
+      "pinyin": "bing gen",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病故"
+      ],
+      "英文": [
+        "die of an illness"
+      ],
+      "pinyin": "bing gu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病害"
+      ],
+      "英文": [
+        "plant disease"
+      ],
+      "pinyin": "bing hai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病号"
+      ],
+      "英文": [
+        "patient",
+        "sick personnel",
+        "person on the sick list"
+      ],
+      "pinyin": "bing hao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病患"
+      ],
+      "英文": [
+        "illness",
+        "disease",
+        "patient",
+        "sufferer"
+      ],
+      "pinyin": "bing huan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病机"
+      ],
+      "英文": [
+        "pathogenesis"
+      ],
+      "pinyin": "bing ji",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病家"
+      ],
+      "英文": [
+        "a patient and his family"
+      ],
+      "pinyin": "bing jia",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病假"
+      ],
+      "英文": [
+        "sick leave"
+      ],
+      "pinyin": "bing jia",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病句"
+      ],
+      "英文": [
+        "error",
+        "defective sentence"
+      ],
+      "pinyin": "bing ju",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病菌"
+      ],
+      "英文": [
+        "germs",
+        "harmful bacteria",
+        "pathogenic bacteria"
+      ],
+      "pinyin": "bing jun",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病苦"
+      ],
+      "英文": [
+        "pains",
+        "sufferings"
+      ],
+      "pinyin": "bing ku",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病况"
+      ],
+      "英文": [
+        "state of an illness",
+        "patient's condition"
+      ],
+      "pinyin": "bing kuang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病理"
+      ],
+      "英文": [
+        "pathology"
+      ],
+      "pinyin": "bing li",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病历"
+      ],
+      "英文": [
+        "case history",
+        "medical record"
+      ],
+      "pinyin": "bing li",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病例"
+      ],
+      "英文": [
+        "case",
+        "occurrence of illness"
+      ],
+      "pinyin": "bing li",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病脉"
+      ],
+      "英文": [
+        "abnormal pulse"
+      ],
+      "pinyin": "bing mai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    }
+  ]
+}

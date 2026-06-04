@@ -1,0 +1,359 @@
+{
+  "words": [
+    {
+      "中文": [
+        "棒糖"
+      ],
+      "英文": [
+        "sucker",
+        "lollipop"
+      ],
+      "pinyin": "bang tang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "棒子"
+      ],
+      "英文": [
+        "club",
+        "stick",
+        "maize",
+        "cudgel",
+        "Korean"
+      ],
+      "pinyin": "bang zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "磅礴"
+      ],
+      "英文": [
+        "fill; to pervade",
+        "majestic; boundless"
+      ],
+      "pinyin": "pang bo",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "磅秤"
+      ],
+      "英文": [
+        "scale",
+        "platform balance"
+      ],
+      "pinyin": "bang cheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包办"
+      ],
+      "英文": [
+        "run the whole show"
+      ],
+      "pinyin": "bao ban",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "包包"
+      ],
+      "英文": [
+        "handbag; purse",
+        "bag one carries",
+        "small bump on the skin"
+      ],
+      "pinyin": "bao bao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包被"
+      ],
+      "英文": [
+        "peridium"
+      ],
+      "pinyin": "bao bei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包菜"
+      ],
+      "英文": [
+        "cabbage"
+      ],
+      "pinyin": "bao cai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包藏"
+      ],
+      "英文": [
+        "harbor",
+        "contain",
+        "conceal"
+      ],
+      "pinyin": "bao cang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包层"
+      ],
+      "英文": [
+        "cladding",
+        "covering"
+      ],
+      "pinyin": "bao ceng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包抄"
+      ],
+      "英文": [
+        "envelop",
+        "outflank"
+      ],
+      "pinyin": "bao chao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包车"
+      ],
+      "英文": [
+        "hired car",
+        "chartered car"
+      ],
+      "pinyin": "bao che",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包乘"
+      ],
+      "英文": [
+        "charter"
+      ],
+      "pinyin": "bao cheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包船"
+      ],
+      "英文": [
+        "charter a ship"
+      ],
+      "pinyin": "bao chuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "包袋"
+      ],
+      "英文": [
+        "bag"
+      ],
+      "pinyin": "bao dai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包尔"
+      ],
+      "英文": [
+        "Borr"
+      ],
+      "pinyin": "bao er",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包房"
+      ],
+      "英文": [
+        "compartment",
+        "rented room for karaoke"
+      ],
+      "pinyin": "bao fang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包封"
+      ],
+      "英文": [
+        "seal"
+      ],
+      "pinyin": "bao feng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包干"
+      ],
+      "英文": [
+        "allocated task"
+      ],
+      "pinyin": "bao gan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包工"
+      ],
+      "英文": [
+        "contractor",
+        "contract for a job"
+      ],
+      "pinyin": "bao gong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包谷"
+      ],
+      "英文": [
+        "corn; maize"
+      ],
+      "pinyin": "bao gu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包管"
+      ],
+      "英文": [
+        "assure; to guarantee"
+      ],
+      "pinyin": "bao guan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "包河"
+      ],
+      "英文": [
+        "see 包河區|包河区"
+      ],
+      "pinyin": "bao he",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包换"
+      ],
+      "英文": [
+        "warranty",
+        "guarantee replacement"
+      ],
+      "pinyin": "bao huan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包荒"
+      ],
+      "英文": [
+        "cover",
+        "conceal",
+        "be tolerant",
+        "be forgiving"
+      ],
+      "pinyin": "bao huang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "包活"
+      ],
+      "英文": [
+        "contract work"
+      ],
+      "pinyin": "bao huo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包伙"
+      ],
+      "英文": [
+        "see 包飯|包饭"
+      ],
+      "pinyin": "bao huo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包机"
+      ],
+      "英文": [
+        "chartered plane",
+        "charter a plane"
+      ],
+      "pinyin": "bao ji",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "包夹"
+      ],
+      "英文": [
+        "double-teaming",
+        "surround; to hem in"
+      ],
+      "pinyin": "bao jia",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "包间"
+      ],
+      "英文": [
+        "booth",
+        "parlor",
+        "compartment",
+        "private room"
+      ],
+      "pinyin": "bao jian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

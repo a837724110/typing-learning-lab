@@ -1,0 +1,364 @@
+{
+  "words": [
+    {
+      "中文": [
+        "此刻"
+      ],
+      "英文": [
+        "now",
+        "at present",
+        "this moment"
+      ],
+      "pinyin": "ci ke",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "此类"
+      ],
+      "英文": [
+        "such",
+        "this kind",
+        "these kinds"
+      ],
+      "pinyin": "ci lei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "此前"
+      ],
+      "英文": [
+        "previously",
+        "before this",
+        "before then"
+      ],
+      "pinyin": "ci qian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "此时"
+      ],
+      "英文": [
+        "now",
+        "this moment"
+      ],
+      "pinyin": "ci shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "此事"
+      ],
+      "英文": [
+        "this matter"
+      ],
+      "pinyin": "ci shi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "此行"
+      ],
+      "英文": [
+        "this trip"
+      ],
+      "pinyin": "ci xing",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次贷"
+      ],
+      "英文": [
+        "subprime lending",
+        "abbr. for 次級貸款|次级贷款"
+      ],
+      "pinyin": "ci dai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "次第"
+      ],
+      "英文": [
+        "order",
+        "sequence",
+        "one after another"
+      ],
+      "pinyin": "ci di",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "次方"
+      ],
+      "英文": [
+        "nth power"
+      ],
+      "pinyin": "ci fang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次官"
+      ],
+      "英文": [
+        "undersecretary",
+        "secondary official"
+      ],
+      "pinyin": "ci guan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次后"
+      ],
+      "英文": [
+        "then",
+        "afterwards"
+      ],
+      "pinyin": "ci hou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "次货"
+      ],
+      "英文": [
+        "inferior goods",
+        "substandard products"
+      ],
+      "pinyin": "ci huo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次级"
+      ],
+      "英文": [
+        "secondary"
+      ],
+      "pinyin": "ci ji",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次经"
+      ],
+      "英文": [
+        "Apocrypha",
+        "non-canonical text",
+        "dubious classic text"
+      ],
+      "pinyin": "ci jing",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次女"
+      ],
+      "英文": [
+        "second daughter"
+      ],
+      "pinyin": "ci nü",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "次日"
+      ],
+      "英文": [
+        "next day",
+        "the morrow"
+      ],
+      "pinyin": "ci ri",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次生"
+      ],
+      "英文": [
+        "sub-",
+        "secondary",
+        "derivative"
+      ],
+      "pinyin": "ci sheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "次数"
+      ],
+      "英文": [
+        "power",
+        "frequency",
+        "order number",
+        "number of times",
+        "degree of a polynomial"
+      ],
+      "pinyin": "ci shu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "次于"
+      ],
+      "英文": [
+        "second after",
+        "second only to"
+      ],
+      "pinyin": "ci yu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次元"
+      ],
+      "英文": [
+        "dimension"
+      ],
+      "pinyin": "ci yuan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次长"
+      ],
+      "英文": [
+        "deputy chief"
+      ],
+      "pinyin": "ci zhang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次之"
+      ],
+      "英文": [
+        "rank second"
+      ],
+      "pinyin": "ci zhi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "次子"
+      ],
+      "英文": [
+        "second son"
+      ],
+      "pinyin": "ci zi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "伺服"
+      ],
+      "英文": [
+        "servo",
+        "computer server"
+      ],
+      "pinyin": "si fu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "伺机"
+      ],
+      "英文": [
+        "watch for one's chance",
+        "wait for an opportunity"
+      ],
+      "pinyin": "si ji",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "伺隙"
+      ],
+      "英文": [
+        "wait for the opportunity"
+      ],
+      "pinyin": "si xi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "刺柏"
+      ],
+      "英文": [
+        "Chinese juniper"
+      ],
+      "pinyin": "ci bai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "刺胞"
+      ],
+      "英文": [
+        "cnidocyte",
+        "nettle cell of medusa"
+      ],
+      "pinyin": "ci bao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "刺鼻"
+      ],
+      "英文": [
+        "acrid",
+        "pungent",
+        "assail the nostrils"
+      ],
+      "pinyin": "ci bi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "刺穿"
+      ],
+      "英文": [
+        "skewer",
+        "impale",
+        "pierce through"
+      ],
+      "pinyin": "ci chuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

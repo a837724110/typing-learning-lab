@@ -1,0 +1,347 @@
+{
+  "words": [
+    {
+      "中文": [
+        "常宁"
+      ],
+      "英文": [
+        "see 常寧市|常宁市"
+      ],
+      "pinyin": "chang ning",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常青"
+      ],
+      "英文": [
+        "evergreen"
+      ],
+      "pinyin": "chang qing",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常人"
+      ],
+      "英文": [
+        "ordinary person"
+      ],
+      "pinyin": "chang ren",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常任"
+      ],
+      "英文": [
+        "permanent"
+      ],
+      "pinyin": "chang ren",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常设"
+      ],
+      "英文": [
+        "standing or permanent"
+      ],
+      "pinyin": "chang she",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常时"
+      ],
+      "英文": [
+        "often",
+        "usually",
+        "regularly",
+        "frequently"
+      ],
+      "pinyin": "chang shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "常熟"
+      ],
+      "英文": [
+        "see 常熟市"
+      ],
+      "pinyin": "chang shu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常数"
+      ],
+      "英文": [
+        "a constant"
+      ],
+      "pinyin": "chang shu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常态"
+      ],
+      "英文": [
+        "normal state"
+      ],
+      "pinyin": "chang tai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常委"
+      ],
+      "英文": [
+        "standing committee"
+      ],
+      "pinyin": "chang wei",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常温"
+      ],
+      "英文": [
+        "room temperature",
+        "ordinary temperatures"
+      ],
+      "pinyin": "chang wen",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常项"
+      ],
+      "英文": [
+        "constant term"
+      ],
+      "pinyin": "chang xiang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常言"
+      ],
+      "英文": [
+        "common saying"
+      ],
+      "pinyin": "chang yan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常用"
+      ],
+      "英文": [
+        "in common usage"
+      ],
+      "pinyin": "chang yong",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常州"
+      ],
+      "英文": [
+        "see 常州市"
+      ],
+      "pinyin": "chang zhou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常住"
+      ],
+      "英文": [
+        "eternalism",
+        "long-term resident",
+        "permanent residence"
+      ],
+      "pinyin": "chang zhu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常驻"
+      ],
+      "英文": [
+        "resident",
+        "permanent"
+      ],
+      "pinyin": "chang zhu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "厂工"
+      ],
+      "英文": [
+        "factory",
+        "factory worker"
+      ],
+      "pinyin": "chang gong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "厂规"
+      ],
+      "英文": [
+        "factory regulations"
+      ],
+      "pinyin": "chang gui",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "厂家"
+      ],
+      "英文": [
+        "factory; manufacturer"
+      ],
+      "pinyin": "chang jia",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "厂矿"
+      ],
+      "英文": [
+        "factories and mines"
+      ],
+      "pinyin": "chang kuang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "厂牌"
+      ],
+      "英文": [
+        "brand"
+      ],
+      "pinyin": "chang pai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "厂商"
+      ],
+      "英文": [
+        "producer",
+        "manufacturer"
+      ],
+      "pinyin": "chang shang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "厂史"
+      ],
+      "英文": [
+        "factory history"
+      ],
+      "pinyin": "chang shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "厂丝"
+      ],
+      "英文": [
+        "filature silk"
+      ],
+      "pinyin": "chang si",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "厂长"
+      ],
+      "英文": [
+        "factory director"
+      ],
+      "pinyin": "chang zhang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "厂址"
+      ],
+      "英文": [
+        "location",
+        "factory site"
+      ],
+      "pinyin": "chang zhi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "厂主"
+      ],
+      "英文": [
+        "factory owner"
+      ],
+      "pinyin": "chang zhu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "厂子"
+      ],
+      "英文": [
+        "mill",
+        "yard",
+        "depot",
+        "factory"
+      ],
+      "pinyin": "chang zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "场次"
+      ],
+      "英文": [
+        "screening; performance"
+      ],
+      "pinyin": "chang ci",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

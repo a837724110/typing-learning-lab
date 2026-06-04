@@ -1,0 +1,347 @@
+{
+  "words": [
+    {
+      "中文": [
+        "慈爱"
+      ],
+      "英文": [
+        "love",
+        "devotion"
+      ],
+      "pinyin": "ci ai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "慈悲"
+      ],
+      "英文": [
+        "mercy"
+      ],
+      "pinyin": "ci bei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "慈姑"
+      ],
+      "英文": [
+        "arrowhead"
+      ],
+      "pinyin": "ci gu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "慈和"
+      ],
+      "英文": [
+        "kindly",
+        "amiable"
+      ],
+      "pinyin": "ci he",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "慈利"
+      ],
+      "英文": [
+        "see 慈利縣|慈利县"
+      ],
+      "pinyin": "ci li",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "慈母"
+      ],
+      "英文": [
+        "warm, caring mother"
+      ],
+      "pinyin": "ci mu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "慈善"
+      ],
+      "英文": [
+        "benevolent",
+        "charitable"
+      ],
+      "pinyin": "ci shan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "慈石"
+      ],
+      "英文": [
+        "magnetite Fe3O4"
+      ],
+      "pinyin": "ci shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "慈溪"
+      ],
+      "英文": [
+        "see 慈溪市"
+      ],
+      "pinyin": "ci xi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辞呈"
+      ],
+      "英文": [
+        "resignation"
+      ],
+      "pinyin": "ci cheng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辞典"
+      ],
+      "英文": [
+        "dictionary"
+      ],
+      "pinyin": "ci dian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辞掉"
+      ],
+      "英文": [
+        "quit",
+        "dismiss"
+      ],
+      "pinyin": "ci diao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "辞格"
+      ],
+      "英文": [
+        "figure of speech"
+      ],
+      "pinyin": "ci ge",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辞工"
+      ],
+      "英文": [
+        "resign from a job"
+      ],
+      "pinyin": "ci gong",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辞官"
+      ],
+      "英文": [
+        "resign a government post"
+      ],
+      "pinyin": "ci guan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辞去"
+      ],
+      "英文": [
+        "quit",
+        "resign"
+      ],
+      "pinyin": "ci qu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "辞任"
+      ],
+      "英文": [
+        "resign"
+      ],
+      "pinyin": "ci ren",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "辞书"
+      ],
+      "英文": [
+        "dictionary",
+        "encyclopedia"
+      ],
+      "pinyin": "ci shu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辞退"
+      ],
+      "英文": [
+        "fire",
+        "dismiss",
+        "discharge"
+      ],
+      "pinyin": "ci tui",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "辞谢"
+      ],
+      "英文": [
+        "decline gratefully"
+      ],
+      "pinyin": "ci xie",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辞行"
+      ],
+      "英文": [
+        "farewells",
+        "leave-taking",
+        "say goodbye"
+      ],
+      "pinyin": "ci xing",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辞藻"
+      ],
+      "英文": [
+        "rhetoric"
+      ],
+      "pinyin": "ci zao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "辞灶"
+      ],
+      "英文": [
+        "see 送灶"
+      ],
+      "pinyin": "ci zao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "辞章"
+      ],
+      "英文": [
+        "rhetoric",
+        "poetry and prose"
+      ],
+      "pinyin": "ci zhang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "磁暴"
+      ],
+      "英文": [
+        "magnetic storm"
+      ],
+      "pinyin": "ci bao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "磁层"
+      ],
+      "英文": [
+        "magnetosphere",
+        "magnetic layer"
+      ],
+      "pinyin": "ci ceng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "磁场"
+      ],
+      "英文": [
+        "magnetic field"
+      ],
+      "pinyin": "ci chang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "磁碟"
+      ],
+      "英文": [
+        "computer disk"
+      ],
+      "pinyin": "ci die",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "磁钉"
+      ],
+      "英文": [
+        "button magnet"
+      ],
+      "pinyin": "ci ding",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "磁浮"
+      ],
+      "英文": [
+        "maglev",
+        "magnetic levitation"
+      ],
+      "pinyin": "ci fu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "words": [
+    {
+      "中文": [
+        "口味"
+      ],
+      "英文": [
+        "tastes",
+        "flavor",
+        "a person's preferences"
+      ],
+      "pinyin": "kǒu wèi",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "会计"
+      ],
+      "英文": [
+        "accountant",
+        "accounting",
+        "accountancy"
+      ],
+      "pinyin": "kuài jì",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "矿泉水"
+      ],
+      "英文": [
+        "mineral spring water"
+      ],
+      "pinyin": "kuàng quán shuǐ",
+      "level": "HSK 5",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "辣椒"
+      ],
+      "英文": [
+        "chili",
+        "hot pepper"
+      ],
+      "pinyin": "là jiāo",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "蜡烛"
+      ],
+      "英文": [
+        "candle"
+      ],
+      "pinyin": "là zhú",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "来自"
+      ],
+      "英文": [
+        "From:",
+        "come from"
+      ],
+      "pinyin": "lái zì",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "劳动"
+      ],
+      "英文": [
+        "work",
+        "toil",
+        "physical labor"
+      ],
+      "pinyin": "láo dòng",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "劳驾"
+      ],
+      "英文": [
+        "excuse me"
+      ],
+      "pinyin": "láo jià",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "老百姓"
+      ],
+      "英文": [
+        "ordinary people"
+      ],
+      "pinyin": "lǎo bǎi xìng",
+      "level": "HSK 5",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "老板"
+      ],
+      "英文": [
+        "boss",
+        "business proprietor"
+      ],
+      "pinyin": "lǎo bǎn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "老实"
+      ],
+      "英文": [
+        "naive",
+        "honest",
+        "sincere",
+        "open and guileless"
+      ],
+      "pinyin": "lǎo shí",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "老鼠"
+      ],
+      "英文": [
+        "rat",
+        "mouse"
+      ],
+      "pinyin": "lǎo shǔ",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "姥姥"
+      ],
+      "英文": [
+        "mother's mother",
+        "maternal grandmother"
+      ],
+      "pinyin": "lǎo lao",
+      "level": "HSK 5",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "乐观"
+      ],
+      "英文": [
+        "hopeful",
+        "optimistic"
+      ],
+      "pinyin": "lè guān",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "离婚"
+      ],
+      "英文": [
+        "divorce",
+        "divorced from"
+      ],
+      "pinyin": "lí hūn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "厘米"
+      ],
+      "英文": [
+        "centimeter",
+        "also written 厘米"
+      ],
+      "pinyin": "lí mǐ",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "礼拜天"
+      ],
+      "英文": [
+        "Sunday"
+      ],
+      "pinyin": "lǐ bài tiān",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "理论"
+      ],
+      "英文": [
+        "theory"
+      ],
+      "pinyin": "lǐ lùn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "理由"
+      ],
+      "英文": [
+        "reason",
+        "grounds",
+        "justification"
+      ],
+      "pinyin": "lǐ yóu",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "立方"
+      ],
+      "英文": [
+        "cube"
+      ],
+      "pinyin": "lì fāng",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "立即"
+      ],
+      "英文": [
+        "immediately"
+      ],
+      "pinyin": "lì jí",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "立刻"
+      ],
+      "英文": [
+        "prompt",
+        "promptly",
+        "forthwith",
+        "immediate",
+        "thereupon"
+      ],
+      "pinyin": "lì kè",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "力量"
+      ],
+      "英文": [
+        "power",
+        "force",
+        "strength"
+      ],
+      "pinyin": "lì liang",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "利润"
+      ],
+      "英文": [
+        "profits"
+      ],
+      "pinyin": "lì rùn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "利息"
+      ],
+      "英文": [
+        "interest"
+      ],
+      "pinyin": "lì xī",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "利益"
+      ],
+      "英文": [
+        "benefit",
+        "interest"
+      ],
+      "pinyin": "lì yì",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "利用"
+      ],
+      "英文": [
+        "use",
+        "exploit",
+        "utilize",
+        "make use of",
+        "take advantage of"
+      ],
+      "pinyin": "lì yòng",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "连忙"
+      ],
+      "英文": [
+        "promptly",
+        "at once"
+      ],
+      "pinyin": "lián máng",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "连续剧"
+      ],
+      "英文": [
+        "show in parts",
+        "dramatic series",
+        "serialized drama"
+      ],
+      "pinyin": "lián xù jù",
+      "level": "HSK 5",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "联合"
+      ],
+      "英文": [
+        "join",
+        "unite",
+        "combine",
+        "alliance"
+      ],
+      "pinyin": "lián hé",
+      "level": "HSK 5",
+      "难度": "低年级"
+    }
+  ]
+}

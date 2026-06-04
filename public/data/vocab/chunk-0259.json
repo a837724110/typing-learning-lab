@@ -1,0 +1,366 @@
+{
+  "words": [
+    {
+      "中文": [
+        "插嘴"
+      ],
+      "英文": [
+        "interrupt",
+        "butt in",
+        "cut into a conversation"
+      ],
+      "pinyin": "cha zui",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "插座"
+      ],
+      "英文": [
+        "socket",
+        "outlet"
+      ],
+      "pinyin": "cha zuo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查办"
+      ],
+      "英文": [
+        "investigate and handle"
+      ],
+      "pinyin": "cha ban",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查出"
+      ],
+      "英文": [
+        "discover",
+        "find out"
+      ],
+      "pinyin": "cha chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查处"
+      ],
+      "英文": [
+        "investigate and handle"
+      ],
+      "pinyin": "cha chu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查德"
+      ],
+      "英文": [
+        "Chad"
+      ],
+      "pinyin": "cha de",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查点"
+      ],
+      "英文": [
+        "check",
+        "tally",
+        "inventory"
+      ],
+      "pinyin": "cha dian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查对"
+      ],
+      "英文": [
+        "check",
+        "examine",
+        "scrutinize"
+      ],
+      "pinyin": "cha dui",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查房"
+      ],
+      "英文": [
+        "do the rounds",
+        "inspect a room"
+      ],
+      "pinyin": "cha fang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查访"
+      ],
+      "英文": [
+        "investigate"
+      ],
+      "pinyin": "cha fang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查封"
+      ],
+      "英文": [
+        "seize",
+        "sequester",
+        "seal up",
+        "close down"
+      ],
+      "pinyin": "cha feng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查岗"
+      ],
+      "英文": [
+        "check up on sb",
+        "check the guard posts"
+      ],
+      "pinyin": "cha gang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查核"
+      ],
+      "英文": [
+        "check"
+      ],
+      "pinyin": "cha he",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查缉"
+      ],
+      "英文": [
+        "search for and seize"
+      ],
+      "pinyin": "cha ji",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查检"
+      ],
+      "英文": [
+        "check",
+        "consult",
+        "look up"
+      ],
+      "pinyin": "cha jian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查禁"
+      ],
+      "英文": [
+        "ban",
+        "prohibit",
+        "suppress"
+      ],
+      "pinyin": "cha jin",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查究"
+      ],
+      "英文": [
+        "investigate",
+        "follow up a study"
+      ],
+      "pinyin": "cha jiu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查勘"
+      ],
+      "英文": [
+        "investigate"
+      ],
+      "pinyin": "cha kan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查看"
+      ],
+      "英文": [
+        "examine",
+        "check up",
+        "look over",
+        "ferret out"
+      ],
+      "pinyin": "cha kan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查扣"
+      ],
+      "英文": [
+        "seize",
+        "confiscate"
+      ],
+      "pinyin": "cha kou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查没"
+      ],
+      "英文": [
+        "confiscate"
+      ],
+      "pinyin": "cha mo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查明"
+      ],
+      "英文": [
+        "ascertain",
+        "investigate and find out"
+      ],
+      "pinyin": "cha ming",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查铺"
+      ],
+      "英文": [
+        "conduct a bed check"
+      ],
+      "pinyin": "cha pu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查清"
+      ],
+      "英文": [
+        "clarify",
+        "ascertain",
+        "find out",
+        "get to the bottom of"
+      ],
+      "pinyin": "cha qing",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查哨"
+      ],
+      "英文": [
+        "check the sentries"
+      ],
+      "pinyin": "cha shao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查实"
+      ],
+      "英文": [
+        "verify; to ascertain"
+      ],
+      "pinyin": "cha shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查收"
+      ],
+      "英文": [
+        "check for receipt of"
+      ],
+      "pinyin": "cha shou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "查探"
+      ],
+      "英文": [
+        "check",
+        "probe",
+        "investigate"
+      ],
+      "pinyin": "cha tan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查问"
+      ],
+      "英文": [
+        "inquire about"
+      ],
+      "pinyin": "cha wen",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查询"
+      ],
+      "英文": [
+        "check",
+        "query",
+        "inquire",
+        "consult",
+        "inquiry"
+      ],
+      "pinyin": "cha xun",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

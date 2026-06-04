@@ -1,0 +1,352 @@
+{
+  "words": [
+    {
+      "中文": [
+        "病媒"
+      ],
+      "英文": [
+        "vector"
+      ],
+      "pinyin": "bing mei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病魔"
+      ],
+      "英文": [
+        "serious illness"
+      ],
+      "pinyin": "bing mo",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病情"
+      ],
+      "英文": [
+        "state of an illness",
+        "patient's condition"
+      ],
+      "pinyin": "bing qing",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病人"
+      ],
+      "英文": [
+        "patient",
+        "invalid",
+        "sick person"
+      ],
+      "pinyin": "bing ren",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病容"
+      ],
+      "英文": [
+        "sickly look"
+      ],
+      "pinyin": "bing rong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "病弱"
+      ],
+      "英文": [
+        "sickly",
+        "invalid",
+        "sick and weak"
+      ],
+      "pinyin": "bing ruo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病史"
+      ],
+      "英文": [
+        "medical history"
+      ],
+      "pinyin": "bing shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病势"
+      ],
+      "英文": [
+        "patient's condition"
+      ],
+      "pinyin": "bing shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病室"
+      ],
+      "英文": [
+        "ward",
+        "sickroom",
+        "infirmary"
+      ],
+      "pinyin": "bing shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病逝"
+      ],
+      "英文": [
+        "die of illness"
+      ],
+      "pinyin": "bing shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病死"
+      ],
+      "英文": [
+        "die of illness",
+        "fall ill and die"
+      ],
+      "pinyin": "bing si",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病榻"
+      ],
+      "英文": [
+        "sickbed"
+      ],
+      "pinyin": "bing ta",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病态"
+      ],
+      "英文": [
+        "morbid or abnormal state"
+      ],
+      "pinyin": "bing tai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病痛"
+      ],
+      "英文": [
+        "ailment",
+        "indisposition",
+        "slight illness"
+      ],
+      "pinyin": "bing tong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病危"
+      ],
+      "英文": [
+        "be critically ill",
+        "be terminally ill"
+      ],
+      "pinyin": "bing wei",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病象"
+      ],
+      "英文": [
+        "symptom"
+      ],
+      "pinyin": "bing xiang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病邪"
+      ],
+      "英文": [
+        "pathogeny in TCM"
+      ],
+      "pinyin": "bing xie",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病休"
+      ],
+      "英文": [
+        "be on sick leave"
+      ],
+      "pinyin": "bing xiu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病因"
+      ],
+      "英文": [
+        "pathogen",
+        "cause of disease"
+      ],
+      "pinyin": "bing yin",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病友"
+      ],
+      "英文": [
+        "wardmate"
+      ],
+      "pinyin": "bing you",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病愈"
+      ],
+      "英文": [
+        "recover"
+      ],
+      "pinyin": "bing yu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病员"
+      ],
+      "英文": [
+        "patient",
+        "sick personnel",
+        "person on the sick list"
+      ],
+      "pinyin": "bing yuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病原"
+      ],
+      "英文": [
+        "pathogen",
+        "cause of disease"
+      ],
+      "pinyin": "bing yuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病源"
+      ],
+      "英文": [
+        "cause of disease"
+      ],
+      "pinyin": "bing yuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病院"
+      ],
+      "英文": [
+        "specialized hospital"
+      ],
+      "pinyin": "bing yuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病灶"
+      ],
+      "英文": [
+        "nidus",
+        "lesion",
+        "focus of infection"
+      ],
+      "pinyin": "bing zao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病者"
+      ],
+      "英文": [
+        "sick person; patient"
+      ],
+      "pinyin": "bing zhe",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "病征"
+      ],
+      "英文": [
+        "symptom"
+      ],
+      "pinyin": "bing zheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病症"
+      ],
+      "英文": [
+        "disease",
+        "illness"
+      ],
+      "pinyin": "bing zheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "病重"
+      ],
+      "英文": [
+        "seriously ill"
+      ],
+      "pinyin": "bing zhong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    }
+  ]
+}

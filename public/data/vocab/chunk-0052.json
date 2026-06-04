@@ -1,0 +1,385 @@
+{
+  "words": [
+    {
+      "中文": [
+        "设计"
+      ],
+      "英文": [
+        "plan",
+        "plan",
+        "design",
+        "design"
+      ],
+      "pinyin": "shè jì",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "设施"
+      ],
+      "英文": [
+        "facilities",
+        "installation"
+      ],
+      "pinyin": "shè shī",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "射击"
+      ],
+      "英文": [
+        "fire",
+        "shoot"
+      ],
+      "pinyin": "shè jī",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "摄影"
+      ],
+      "英文": [
+        "shoot",
+        "photography",
+        "take a photograph"
+      ],
+      "pinyin": "shè yǐng",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "深刻"
+      ],
+      "英文": [
+        "deep",
+        "profound",
+        "deep-going"
+      ],
+      "pinyin": "shēn kè",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "身材"
+      ],
+      "英文": [
+        "build",
+        "figure",
+        "stature"
+      ],
+      "pinyin": "shēn cái",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "身份"
+      ],
+      "英文": [
+        "rank",
+        "status",
+        "dignity",
+        "identity",
+        "capacity"
+      ],
+      "pinyin": "shēn fèn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "神话"
+      ],
+      "英文": [
+        "myth",
+        "legend",
+        "mythology",
+        "fairy tale"
+      ],
+      "pinyin": "shén huà",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "神经"
+      ],
+      "英文": [
+        "nerve"
+      ],
+      "pinyin": "shén jīng",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "神秘"
+      ],
+      "英文": [
+        "mystery",
+        "mysterious"
+      ],
+      "pinyin": "shén mì",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "生产"
+      ],
+      "英文": [
+        "produce",
+        "childbirth",
+        "parturition",
+        "manufacture"
+      ],
+      "pinyin": "shēng chǎn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "生动"
+      ],
+      "英文": [
+        "vivid",
+        "lively"
+      ],
+      "pinyin": "shēng dòng",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "声调"
+      ],
+      "英文": [
+        "tone",
+        "note",
+        "a tone"
+      ],
+      "pinyin": "shēng diào",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "绳子"
+      ],
+      "英文": [
+        "cord",
+        "rope",
+        "string"
+      ],
+      "pinyin": "shéng zi",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "省略"
+      ],
+      "英文": [
+        "leave out",
+        "an omission"
+      ],
+      "pinyin": "shěng lvè",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "胜利"
+      ],
+      "英文": [
+        "victory"
+      ],
+      "pinyin": "shèng lì",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "失眠"
+      ],
+      "英文": [
+        "suffer from insomnia"
+      ],
+      "pinyin": "shī mián",
+      "level": "HSK 5",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "失去"
+      ],
+      "英文": [
+        "lose"
+      ],
+      "pinyin": "shī qù",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "失业"
+      ],
+      "英文": [
+        "unemployment",
+        "lose one's job"
+      ],
+      "pinyin": "shī yè",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "时代"
+      ],
+      "英文": [
+        "age",
+        "era",
+        "epoch",
+        "period"
+      ],
+      "pinyin": "shí dài",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "时刻"
+      ],
+      "英文": [
+        "moment",
+        "always",
+        "constantly"
+      ],
+      "pinyin": "shí kè",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "时髦"
+      ],
+      "英文": [
+        "fashionable",
+        "in vogue"
+      ],
+      "pinyin": "shí máo",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "时期"
+      ],
+      "英文": [
+        "phase",
+        "period"
+      ],
+      "pinyin": "shí qī",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "时尚"
+      ],
+      "英文": [
+        "fad",
+        "fashion",
+        "fashionable"
+      ],
+      "pinyin": "shí shàng",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "实话"
+      ],
+      "英文": [
+        "truth"
+      ],
+      "pinyin": "shí huà",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "实践"
+      ],
+      "英文": [
+        "fulfill",
+        "practice",
+        "put into practice"
+      ],
+      "pinyin": "shí jiàn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "实习"
+      ],
+      "英文": [
+        "intern",
+        "practice",
+        "internship",
+        "field work"
+      ],
+      "pinyin": "shí xí",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "实现"
+      ],
+      "英文": [
+        "achieve",
+        "realize",
+        "implement",
+        "bring about"
+      ],
+      "pinyin": "shí xiàn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "实行"
+      ],
+      "英文": [
+        "implement",
+        "carry out",
+        "put into practice"
+      ],
+      "pinyin": "shí xíng",
+      "level": "HSK 5",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "实验"
+      ],
+      "英文": [
+        "test",
+        "experiment",
+        "experiment",
+        "experimental"
+      ],
+      "pinyin": "shí yàn",
+      "level": "HSK 5",
+      "难度": "低年级"
+    }
+  ]
+}

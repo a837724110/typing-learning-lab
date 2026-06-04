@@ -1,0 +1,356 @@
+{
+  "words": [
+    {
+      "中文": [
+        "查验"
+      ],
+      "英文": [
+        "examine",
+        "inspection"
+      ],
+      "pinyin": "cha yan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查夜"
+      ],
+      "英文": [
+        "night patrol",
+        "make nightly rounds"
+      ],
+      "pinyin": "cha ye",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查阅"
+      ],
+      "英文": [
+        "consult",
+        "refer to"
+      ],
+      "pinyin": "cha yue",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "查帐"
+      ],
+      "英文": [
+        "audit accounts",
+        "inspect accounting books"
+      ],
+      "pinyin": "cha zhang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查找"
+      ],
+      "英文": [
+        "look up",
+        "search for"
+      ],
+      "pinyin": "cha zhao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "查证"
+      ],
+      "英文": [
+        "check",
+        "verify"
+      ],
+      "pinyin": "cha zheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茬口"
+      ],
+      "英文": [
+        "an opportunity"
+      ],
+      "pinyin": "cha kou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茬子"
+      ],
+      "英文": [
+        "stubble"
+      ],
+      "pinyin": "cha zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶包"
+      ],
+      "英文": [
+        "trouble",
+        "tea bag"
+      ],
+      "pinyin": "cha bao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶杯"
+      ],
+      "英文": [
+        "cup",
+        "mug",
+        "teacup",
+        "tea-glass"
+      ],
+      "pinyin": "cha bei",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶袋"
+      ],
+      "英文": [
+        "tea bag"
+      ],
+      "pinyin": "cha dai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶道"
+      ],
+      "英文": [
+        "sado",
+        "Japanese tea ceremony"
+      ],
+      "pinyin": "cha dao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶点"
+      ],
+      "英文": [
+        "refreshments",
+        "tea and cake",
+        "tea and dim sum"
+      ],
+      "pinyin": "cha dian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶坊"
+      ],
+      "英文": [
+        "teahouse"
+      ],
+      "pinyin": "cha fang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶房"
+      ],
+      "英文": [
+        "waiter",
+        "porter",
+        "steward",
+        "teahouse"
+      ],
+      "pinyin": "cha fang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶缸"
+      ],
+      "英文": [
+        "mug"
+      ],
+      "pinyin": "cha gang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶垢"
+      ],
+      "英文": [
+        "tea stain"
+      ],
+      "pinyin": "cha gou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶馆"
+      ],
+      "英文": [
+        "teahouse"
+      ],
+      "pinyin": "cha guan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶壶"
+      ],
+      "英文": [
+        "teapot"
+      ],
+      "pinyin": "cha hu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶花"
+      ],
+      "英文": [
+        "camellia"
+      ],
+      "pinyin": "cha hua",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶会"
+      ],
+      "英文": [
+        "tea party"
+      ],
+      "pinyin": "cha hui",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶几"
+      ],
+      "英文": [
+        "teapoy",
+        "coffee table",
+        "small side table"
+      ],
+      "pinyin": "cha ji",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶碱"
+      ],
+      "英文": [
+        "Theophylline"
+      ],
+      "pinyin": "cha jian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶晶"
+      ],
+      "英文": [
+        "topaz",
+        "yellow quartz"
+      ],
+      "pinyin": "cha jing",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶具"
+      ],
+      "英文": [
+        "tea set",
+        "tea service"
+      ],
+      "pinyin": "cha ju",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶陵"
+      ],
+      "英文": [
+        "see 茶陵縣|茶陵县"
+      ],
+      "pinyin": "cha ling",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶楼"
+      ],
+      "英文": [
+        "teahouse"
+      ],
+      "pinyin": "cha lou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "茶农"
+      ],
+      "英文": [
+        "tea grower"
+      ],
+      "pinyin": "cha nong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶钱"
+      ],
+      "英文": [
+        "tip; gratuity",
+        "payment for tea"
+      ],
+      "pinyin": "cha qian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "茶色"
+      ],
+      "英文": [
+        "tawny",
+        "dark brown"
+      ],
+      "pinyin": "cha se",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

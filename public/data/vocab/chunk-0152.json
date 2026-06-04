@@ -1,0 +1,350 @@
+{
+  "words": [
+    {
+      "中文": [
+        "按赞"
+      ],
+      "英文": [
+        "like"
+      ],
+      "pinyin": "an zan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "按诊"
+      ],
+      "英文": [
+        "palpation"
+      ],
+      "pinyin": "an zhen",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "案称"
+      ],
+      "英文": [
+        "counter scale"
+      ],
+      "pinyin": "an cheng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "案底"
+      ],
+      "英文": [
+        "criminal record"
+      ],
+      "pinyin": "an di",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "案发"
+      ],
+      "英文": [
+        "occur",
+        "be discovered"
+      ],
+      "pinyin": "an fa",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "案卷"
+      ],
+      "英文": [
+        "files",
+        "records",
+        "archives"
+      ],
+      "pinyin": "an juan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "案情"
+      ],
+      "英文": [
+        "case",
+        "details of a case"
+      ],
+      "pinyin": "an qing",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "案头"
+      ],
+      "英文": [
+        "on one's desk"
+      ],
+      "pinyin": "an tou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "案文"
+      ],
+      "英文": [
+        "text"
+      ],
+      "pinyin": "an wen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "案由"
+      ],
+      "英文": [
+        "brief",
+        "summary",
+        "main points of a case"
+      ],
+      "pinyin": "an you",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "案子"
+      ],
+      "英文": [
+        "long table; counter"
+      ],
+      "pinyin": "an zi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暗暗"
+      ],
+      "英文": [
+        "secretly",
+        "inwardly"
+      ],
+      "pinyin": "an an",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暗堡"
+      ],
+      "英文": [
+        "bunker"
+      ],
+      "pinyin": "an bao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暗藏"
+      ],
+      "英文": [
+        "hide",
+        "conceal"
+      ],
+      "pinyin": "an cang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暗娼"
+      ],
+      "英文": [
+        "unlicensed prostitute"
+      ],
+      "pinyin": "an chang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暗潮"
+      ],
+      "英文": [
+        "undercurrent"
+      ],
+      "pinyin": "an chao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暗处"
+      ],
+      "英文": [
+        "secret place"
+      ],
+      "pinyin": "an chu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暗疮"
+      ],
+      "英文": [
+        "acne"
+      ],
+      "pinyin": "an chuang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暗袋"
+      ],
+      "英文": [
+        "camera bag"
+      ],
+      "pinyin": "an dai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暗淡"
+      ],
+      "英文": [
+        "gloomy; bleak",
+        "dark; dim ; dull ; drab"
+      ],
+      "pinyin": "an dan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暗疔"
+      ],
+      "英文": [
+        "armpit boil",
+        "axillary furuncle"
+      ],
+      "pinyin": "an ding",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暗煅"
+      ],
+      "英文": [
+        "sealed pot calcination"
+      ],
+      "pinyin": "an duan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暗房"
+      ],
+      "英文": [
+        "darkroom"
+      ],
+      "pinyin": "an fang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暗访"
+      ],
+      "英文": [
+        "make secret inquiries",
+        "investigate in secret"
+      ],
+      "pinyin": "an fang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暗害"
+      ],
+      "英文": [
+        "kill secretly",
+        "stab in the back"
+      ],
+      "pinyin": "an hai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "暗含"
+      ],
+      "英文": [
+        "implicit"
+      ],
+      "pinyin": "an han",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暗号"
+      ],
+      "英文": [
+        "password",
+        "countersign",
+        "secret signal"
+      ],
+      "pinyin": "an hao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "暗合"
+      ],
+      "英文": [
+        "of one mind",
+        "agree implicitly"
+      ],
+      "pinyin": "an he",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暗河"
+      ],
+      "英文": [
+        "underground river"
+      ],
+      "pinyin": "an he",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "暗盒"
+      ],
+      "英文": [
+        "magazine",
+        "cassette"
+      ],
+      "pinyin": "an he",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

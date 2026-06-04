@@ -1,0 +1,361 @@
+{
+  "words": [
+    {
+      "中文": [
+        "叉架"
+      ],
+      "英文": [
+        "trestle",
+        "X-shaped frame"
+      ],
+      "pinyin": "cha jia",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "叉烧"
+      ],
+      "英文": [
+        "char siu",
+        "barbecued pork"
+      ],
+      "pinyin": "cha shao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "叉勺"
+      ],
+      "英文": [
+        "spork"
+      ],
+      "pinyin": "cha shao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "叉头"
+      ],
+      "英文": [
+        "prong of a fork"
+      ],
+      "pinyin": "cha tou",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "叉形"
+      ],
+      "英文": [
+        "forked"
+      ],
+      "pinyin": "cha xing",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插播"
+      ],
+      "英文": [
+        "put a call on hold"
+      ],
+      "pinyin": "cha bo",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "插补"
+      ],
+      "英文": [
+        "interpolation"
+      ],
+      "pinyin": "cha bu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "插槽"
+      ],
+      "英文": [
+        "slot"
+      ],
+      "pinyin": "cha cao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插队"
+      ],
+      "英文": [
+        "cut in line",
+        "jump a queue"
+      ],
+      "pinyin": "cha dui",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "插管"
+      ],
+      "英文": [
+        "tube",
+        "intubate",
+        "intubation"
+      ],
+      "pinyin": "cha guan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插喉"
+      ],
+      "英文": [
+        "intubate"
+      ],
+      "pinyin": "cha hou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插花"
+      ],
+      "英文": [
+        "ikebana",
+        "flower arranging"
+      ],
+      "pinyin": "cha hua",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插画"
+      ],
+      "英文": [
+        "illustration"
+      ],
+      "pinyin": "cha hua",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "插话"
+      ],
+      "英文": [
+        "interrupt",
+        "digression",
+        "interruption"
+      ],
+      "pinyin": "cha hua",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "插件"
+      ],
+      "英文": [
+        "plug-in",
+        "plug in a component"
+      ],
+      "pinyin": "cha jian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插脚"
+      ],
+      "英文": [
+        "prong",
+        "edge in",
+        "shove in"
+      ],
+      "pinyin": "cha jiao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插进"
+      ],
+      "英文": [
+        "insert",
+        "plug in",
+        "stick in"
+      ],
+      "pinyin": "cha jin",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插孔"
+      ],
+      "英文": [
+        "jack",
+        "socket"
+      ],
+      "pinyin": "cha kong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插口"
+      ],
+      "英文": [
+        "socket",
+        "interrupt",
+        "butt in"
+      ],
+      "pinyin": "cha kou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插排"
+      ],
+      "英文": [
+        "power strip"
+      ],
+      "pinyin": "cha pai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "插曲"
+      ],
+      "英文": [
+        "episode",
+        "incident",
+        "incidental music"
+      ],
+      "pinyin": "cha qu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插上"
+      ],
+      "英文": [
+        "insert",
+        "stick in",
+        "plug into"
+      ],
+      "pinyin": "cha shang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插手"
+      ],
+      "英文": [
+        "meddle",
+        "interference",
+        "get involved in"
+      ],
+      "pinyin": "cha shou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插锁"
+      ],
+      "英文": [
+        "bolt-action lock"
+      ],
+      "pinyin": "cha suo",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "插头"
+      ],
+      "英文": [
+        "plug"
+      ],
+      "pinyin": "cha tou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插图"
+      ],
+      "英文": [
+        "illustration"
+      ],
+      "pinyin": "cha tu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "插销"
+      ],
+      "英文": [
+        "bolt",
+        "plug"
+      ],
+      "pinyin": "cha xiao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "插眼"
+      ],
+      "英文": [
+        "place a ward",
+        "poke in the eye"
+      ],
+      "pinyin": "cha yan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "插值"
+      ],
+      "英文": [
+        "interpolation"
+      ],
+      "pinyin": "cha zhi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "插足"
+      ],
+      "英文": [
+        "step in",
+        "take part",
+        "squeeze in",
+        "step between"
+      ],
+      "pinyin": "cha zu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "words": [
+    {
+      "中文": [
+        "小心"
+      ],
+      "英文": [
+        "take care",
+        "be careful"
+      ],
+      "pinyin": "xiǎo xīn",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "校长"
+      ],
+      "英文": [
+        "(college",
+        "headmaster",
+        "university) president"
+      ],
+      "pinyin": "xiào zhǎng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "新闻"
+      ],
+      "英文": [
+        "news"
+      ],
+      "pinyin": "xīn wén",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "新鲜"
+      ],
+      "英文": [
+        "novel",
+        "uncommon",
+        "freshness",
+        "food etc)",
+        "fresh (experience"
+      ],
+      "pinyin": "xīn xiān",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "行李箱"
+      ],
+      "英文": [
+        "suitcase"
+      ],
+      "pinyin": "xíng li xiāng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "兴趣"
+      ],
+      "英文": [
+        "hobby",
+        "interest",
+        "interest"
+      ],
+      "pinyin": "xìng qù",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "熊猫"
+      ],
+      "英文": [
+        "panda"
+      ],
+      "pinyin": "xióng māo",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "需要"
+      ],
+      "英文": [
+        "need",
+        "want",
+        "need",
+        "demand",
+        "require"
+      ],
+      "pinyin": "xū yào",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "选择"
+      ],
+      "英文": [
+        "pick",
+        "select",
+        "choice",
+        "option",
+        "alternative"
+      ],
+      "pinyin": "xuǎn zé",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "眼镜"
+      ],
+      "英文": [
+        "spectacles",
+        "eyeglasses"
+      ],
+      "pinyin": "yǎn jìng",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "要求"
+      ],
+      "英文": [
+        "ask",
+        "demand",
+        "request",
+        "require",
+        "stake a claim"
+      ],
+      "pinyin": "yāo qiú",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "爷爷"
+      ],
+      "英文": [
+        "father's father",
+        "paternal grandfather"
+      ],
+      "pinyin": "yé ye",
+      "level": "HSK 3",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "一定"
+      ],
+      "英文": [
+        "must",
+        "fixed",
+        "given",
+        "surely",
+        "certainly"
+      ],
+      "pinyin": "yī dìng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "一共"
+      ],
+      "英文": [
+        "altogether"
+      ],
+      "pinyin": "yī gòng",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "一会儿"
+      ],
+      "英文": [
+        "a while",
+        "also pr."
+      ],
+      "pinyin": "yī huì r",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "一样"
+      ],
+      "英文": [
+        "same",
+        "like",
+        "equal to",
+        "just like",
+        "the same as"
+      ],
+      "pinyin": "yī yàng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "以后"
+      ],
+      "英文": [
+        "after",
+        "later",
+        "following",
+        "afterwards",
+        "later on"
+      ],
+      "pinyin": "yǐ hòu",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "以前"
+      ],
+      "英文": [
+        "ago",
+        "before",
+        "formerly",
+        "previous"
+      ],
+      "pinyin": "yǐ qián",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "以为"
+      ],
+      "英文": [
+        "think",
+        "believe",
+        "consider",
+        "be under the impression"
+      ],
+      "pinyin": "yǐ wéi",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "一般"
+      ],
+      "英文": [
+        "same",
+        "so-so",
+        "common",
+        "general",
+        "ordinary"
+      ],
+      "pinyin": "yī bān",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "一边"
+      ],
+      "英文": [
+        "one side",
+        "either side",
+        "doing while",
+        "on the one hand",
+        "on the other hand"
+      ],
+      "pinyin": "yī biān",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "一直"
+      ],
+      "英文": [
+        "always",
+        "straight",
+        "continuously",
+        "all along"
+      ],
+      "pinyin": "yī zhí",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "音乐"
+      ],
+      "英文": [
+        "music"
+      ],
+      "pinyin": "yīn yuè",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "银行"
+      ],
+      "英文": [
+        "bank"
+      ],
+      "pinyin": "yín háng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "应该"
+      ],
+      "英文": [
+        "must",
+        "should",
+        "ought to"
+      ],
+      "pinyin": "yīng gāi",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "影响"
+      ],
+      "英文": [
+        "affect",
+        "disturb",
+        "influence",
+        "an effect",
+        "an influence"
+      ],
+      "pinyin": "yǐng xiǎng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "游戏"
+      ],
+      "英文": [
+        "game",
+        "play"
+      ],
+      "pinyin": "yóu xì",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "有名"
+      ],
+      "英文": [
+        "famous",
+        "well-known"
+      ],
+      "pinyin": "yǒu míng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "遇到"
+      ],
+      "英文": [
+        "meet",
+        "run into",
+        "come across"
+      ],
+      "pinyin": "yù dào",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "愿意"
+      ],
+      "英文": [
+        "wish",
+        "want",
+        "ready",
+        "willing"
+      ],
+      "pinyin": "yuàn yì",
+      "level": "HSK 3",
+      "难度": "低年级"
+    }
+  ]
+}

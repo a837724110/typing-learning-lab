@@ -1,0 +1,350 @@
+{
+  "words": [
+    {
+      "中文": [
+        "杯面"
+      ],
+      "英文": [
+        "cup noodles"
+      ],
+      "pinyin": "bei mian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "杯托"
+      ],
+      "英文": [
+        "a saucer"
+      ],
+      "pinyin": "bei tuo",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "杯筊"
+      ],
+      "英文": [
+        "see 杯珓"
+      ],
+      "pinyin": "bei jiao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "悲报"
+      ],
+      "英文": [
+        "sad news; bad news"
+      ],
+      "pinyin": "bei bao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "悲恻"
+      ],
+      "英文": [
+        "grieved",
+        "sorrowful"
+      ],
+      "pinyin": "bei ce",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲愁"
+      ],
+      "英文": [
+        "melancholy"
+      ],
+      "pinyin": "bei chou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "悲楚"
+      ],
+      "英文": [
+        "grieved",
+        "sorrowful"
+      ],
+      "pinyin": "bei chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲怆"
+      ],
+      "英文": [
+        "sorrow",
+        "tragic"
+      ],
+      "pinyin": "bei chuang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲催"
+      ],
+      "英文": [
+        "pathetic",
+        "miserable",
+        "the pits"
+      ],
+      "pinyin": "bei cui",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲摧"
+      ],
+      "英文": [
+        "grieved",
+        "miserable"
+      ],
+      "pinyin": "bei cui",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲悼"
+      ],
+      "英文": [
+        "mourn",
+        "grieve over sb's death"
+      ],
+      "pinyin": "bei dao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲愤"
+      ],
+      "英文": [
+        "grief and indignation"
+      ],
+      "pinyin": "bei fen",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "悲歌"
+      ],
+      "英文": [
+        "sing with solemn fervor"
+      ],
+      "pinyin": "bei ge",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "悲哽"
+      ],
+      "英文": [
+        "choke with grief"
+      ],
+      "pinyin": "bei geng",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "悲剧"
+      ],
+      "英文": [
+        "tragedy"
+      ],
+      "pinyin": "bei ju",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲苦"
+      ],
+      "英文": [
+        "forlorn; miserable"
+      ],
+      "pinyin": "bei ku",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "悲凉"
+      ],
+      "英文": [
+        "dismal",
+        "sorrowful"
+      ],
+      "pinyin": "bei liang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲悯"
+      ],
+      "英文": [
+        "compassionate",
+        "take pity on sb"
+      ],
+      "pinyin": "bei min",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "悲鸣"
+      ],
+      "英文": [
+        "wail; groan",
+        "utter a mournful cry"
+      ],
+      "pinyin": "bei ming",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "悲凄"
+      ],
+      "英文": [
+        "pitiable",
+        "sorrowful"
+      ],
+      "pinyin": "bei qi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲戚"
+      ],
+      "英文": [
+        "mournful"
+      ],
+      "pinyin": "bei qi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲泣"
+      ],
+      "英文": [
+        "weep with grief"
+      ],
+      "pinyin": "bei qi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "悲切"
+      ],
+      "英文": [
+        "mournful"
+      ],
+      "pinyin": "bei qie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲伤"
+      ],
+      "英文": [
+        "sad; sorrowful"
+      ],
+      "pinyin": "bei shang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "悲酸"
+      ],
+      "英文": [
+        "bitter and sad"
+      ],
+      "pinyin": "bei suan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "悲叹"
+      ],
+      "英文": [
+        "bewail",
+        "lament",
+        "sigh mournfully"
+      ],
+      "pinyin": "bei tan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲啼"
+      ],
+      "英文": [
+        "plaintive cry",
+        "wail with grief"
+      ],
+      "pinyin": "bei ti",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "悲恸"
+      ],
+      "英文": [
+        "mournful"
+      ],
+      "pinyin": "bei tong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲痛"
+      ],
+      "英文": [
+        "grieved",
+        "sorrowful"
+      ],
+      "pinyin": "bei tong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悲壮"
+      ],
+      "英文": [
+        "moving and tragic",
+        "solemn and stirring"
+      ],
+      "pinyin": "bei zhuang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

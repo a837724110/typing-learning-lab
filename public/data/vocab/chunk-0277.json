@@ -1,0 +1,351 @@
+{
+  "words": [
+    {
+      "中文": [
+        "撤下"
+      ],
+      "英文": [
+        "remove",
+        "withdraw",
+        "remove from office"
+      ],
+      "pinyin": "che xia",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "撤营"
+      ],
+      "英文": [
+        "withdraw troops"
+      ],
+      "pinyin": "che ying",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "撤职"
+      ],
+      "英文": [
+        "sack",
+        "eliminate",
+        "remove from office"
+      ],
+      "pinyin": "che zhi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "撤走"
+      ],
+      "英文": [
+        "retire",
+        "remove",
+        "withdraw",
+        "evacuate"
+      ],
+      "pinyin": "che zou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "抻面"
+      ],
+      "英文": [
+        "hand-pulled noodles"
+      ],
+      "pinyin": "chen mian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "郴州"
+      ],
+      "英文": [
+        "see 郴州市"
+      ],
+      "pinyin": "chen zhou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "嗔斥"
+      ],
+      "英文": [
+        "scold",
+        "rebuke"
+      ],
+      "pinyin": "chen chi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "嗔诟"
+      ],
+      "英文": [
+        "berate",
+        "curse in rage"
+      ],
+      "pinyin": "chen gou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "嗔怪"
+      ],
+      "英文": [
+        "blame",
+        "rebuke"
+      ],
+      "pinyin": "chen guai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "嗔喝"
+      ],
+      "英文": [
+        "yell at sb in rage"
+      ],
+      "pinyin": "chen he",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "嗔狂"
+      ],
+      "英文": [
+        "be deranged"
+      ],
+      "pinyin": "chen kuang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "嗔目"
+      ],
+      "英文": [
+        "glare",
+        "glare",
+        "glower",
+        "angry look",
+        "stare angrily"
+      ],
+      "pinyin": "chen mu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "嗔怒"
+      ],
+      "英文": [
+        "get angry"
+      ],
+      "pinyin": "chen nu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "嗔色"
+      ],
+      "英文": [
+        "angry or sullen look"
+      ],
+      "pinyin": "chen se",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "嗔视"
+      ],
+      "英文": [
+        "look angrily at"
+      ],
+      "pinyin": "chen shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "嗔怨"
+      ],
+      "英文": [
+        "complain; to reproach"
+      ],
+      "pinyin": "chen yuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "嗔着"
+      ],
+      "英文": [
+        "blame sb for sth"
+      ],
+      "pinyin": "chen zhe",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "尘埃"
+      ],
+      "英文": [
+        "dust"
+      ],
+      "pinyin": "chen ai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "尘暴"
+      ],
+      "英文": [
+        "dust devil"
+      ],
+      "pinyin": "chen bao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "尘肺"
+      ],
+      "英文": [
+        "pneumoconiosis"
+      ],
+      "pinyin": "chen fei",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "尘封"
+      ],
+      "英文": [
+        "dusty",
+        "covered in dust"
+      ],
+      "pinyin": "chen feng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "尘螨"
+      ],
+      "英文": [
+        "dust mite"
+      ],
+      "pinyin": "chen man",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "尘俗"
+      ],
+      "英文": [
+        "mundane world"
+      ],
+      "pinyin": "chen su",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "尘土"
+      ],
+      "英文": [
+        "dust"
+      ],
+      "pinyin": "chen tu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "尘雾"
+      ],
+      "英文": [
+        "smog",
+        "cloud of dust"
+      ],
+      "pinyin": "chen wu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "尘嚣"
+      ],
+      "英文": [
+        "hubbub",
+        "hustle and bustle"
+      ],
+      "pinyin": "chen xiao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "尘云"
+      ],
+      "英文": [
+        "dust cloud"
+      ],
+      "pinyin": "chen yun",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "臣服"
+      ],
+      "英文": [
+        "serve"
+      ],
+      "pinyin": "chen fu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "臣僚"
+      ],
+      "英文": [
+        "court official"
+      ],
+      "pinyin": "chen liao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "臣虏"
+      ],
+      "英文": [
+        "slave"
+      ],
+      "pinyin": "chen lu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

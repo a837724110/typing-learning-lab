@@ -1,0 +1,350 @@
+{
+  "words": [
+    {
+      "中文": [
+        "初犯"
+      ],
+      "英文": [
+        "first offense",
+        "first offender"
+      ],
+      "pinyin": "chu fan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初稿"
+      ],
+      "英文": [
+        "first draft"
+      ],
+      "pinyin": "chu gao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初婚"
+      ],
+      "英文": [
+        "be newly married",
+        "marry for the first time"
+      ],
+      "pinyin": "chu hun",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初恋"
+      ],
+      "英文": [
+        "first love"
+      ],
+      "pinyin": "chu lian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初露"
+      ],
+      "英文": [
+        "first sign"
+      ],
+      "pinyin": "chu lu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初年"
+      ],
+      "英文": [
+        "early years"
+      ],
+      "pinyin": "chu nian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初期"
+      ],
+      "英文": [
+        "initial stage",
+        "beginning period"
+      ],
+      "pinyin": "chu qi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初秋"
+      ],
+      "英文": [
+        "early autumn"
+      ],
+      "pinyin": "chu qiu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初赛"
+      ],
+      "英文": [
+        "preliminary contest"
+      ],
+      "pinyin": "chu sai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初设"
+      ],
+      "英文": [
+        "first founded"
+      ],
+      "pinyin": "chu she",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初审"
+      ],
+      "英文": [
+        "preliminary trial"
+      ],
+      "pinyin": "chu shen",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初升"
+      ],
+      "英文": [
+        "rising"
+      ],
+      "pinyin": "chu sheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "初生"
+      ],
+      "英文": [
+        "newborn",
+        "nascent",
+        "primary"
+      ],
+      "pinyin": "chu sheng",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "初始"
+      ],
+      "英文": [
+        "initial",
+        "starting"
+      ],
+      "pinyin": "chu shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "初试"
+      ],
+      "英文": [
+        "first try",
+        "qualifying exam",
+        "preliminary exam",
+        "preliminary testing"
+      ],
+      "pinyin": "chu shi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初探"
+      ],
+      "英文": [
+        "a preliminary study"
+      ],
+      "pinyin": "chu tan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初夏"
+      ],
+      "英文": [
+        "early summer"
+      ],
+      "pinyin": "chu xia",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初小"
+      ],
+      "英文": [
+        "lower elementary school"
+      ],
+      "pinyin": "chu xiao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初心"
+      ],
+      "英文": [
+        "\"beginner's mind\""
+      ],
+      "pinyin": "chu xin",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初选"
+      ],
+      "英文": [
+        "primary election"
+      ],
+      "pinyin": "chu xuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初叶"
+      ],
+      "英文": [
+        "early part",
+        "the first years"
+      ],
+      "pinyin": "chu ye",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初夜"
+      ],
+      "英文": [
+        "early evening",
+        "wedding night",
+        "first sexual encounter"
+      ],
+      "pinyin": "chu ye",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "初一"
+      ],
+      "英文": [
+        "New Year's Day",
+        "first day of lunar month"
+      ],
+      "pinyin": "chu yi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初中"
+      ],
+      "英文": [
+        "junior high school"
+      ],
+      "pinyin": "chu zhong",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "初衷"
+      ],
+      "英文": [
+        "original intention"
+      ],
+      "pinyin": "chu zhong",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "刍豢"
+      ],
+      "英文": [
+        "livestock",
+        "farm animals"
+      ],
+      "pinyin": "chu huan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "刍粮"
+      ],
+      "英文": [
+        "army provisions"
+      ],
+      "pinyin": "chu liang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "刍秣"
+      ],
+      "英文": [
+        "hay",
+        "fodder"
+      ],
+      "pinyin": "chu mo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "刍荛"
+      ],
+      "英文": [
+        "woodman",
+        "grass mower"
+      ],
+      "pinyin": "chu rao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "刍议"
+      ],
+      "英文": [
+        "my humble opinion"
+      ],
+      "pinyin": "chu yi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "words": [
+    {
+      "中文": [
+        "踩踏"
+      ],
+      "英文": [
+        "trample on"
+      ],
+      "pinyin": "cai ta",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "踩线"
+      ],
+      "英文": [
+        "commit a foot fault"
+      ],
+      "pinyin": "cai xian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "菜场"
+      ],
+      "英文": [
+        "food market"
+      ],
+      "pinyin": "cai chang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜刀"
+      ],
+      "英文": [
+        "cleaver",
+        "kitchen knife",
+        "vegetable knife"
+      ],
+      "pinyin": "cai dao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜地"
+      ],
+      "英文": [
+        "vegetable field"
+      ],
+      "pinyin": "cai di",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "菜豆"
+      ],
+      "英文": [
+        "kidney bean"
+      ],
+      "pinyin": "cai dou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜瓜"
+      ],
+      "英文": [
+        "loofah",
+        "snake melon"
+      ],
+      "pinyin": "cai gua",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜馆"
+      ],
+      "英文": [
+        "restaurant"
+      ],
+      "pinyin": "cai guan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜花"
+      ],
+      "英文": [
+        "gonorrhea",
+        "cauliflower"
+      ],
+      "pinyin": "cai hua",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜鸡"
+      ],
+      "英文": [
+        "total noob"
+      ],
+      "pinyin": "cai ji",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜鸟"
+      ],
+      "英文": [
+        "rookie",
+        "newbie",
+        "beginner"
+      ],
+      "pinyin": "cai niao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜牛"
+      ],
+      "英文": [
+        "beef cattle"
+      ],
+      "pinyin": "cai niu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜农"
+      ],
+      "英文": [
+        "vegetable farmer"
+      ],
+      "pinyin": "cai nong",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "菜品"
+      ],
+      "英文": [
+        "culinary dish"
+      ],
+      "pinyin": "cai pin",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜圃"
+      ],
+      "英文": [
+        "vegetable bed",
+        "vegetable field"
+      ],
+      "pinyin": "cai pu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜谱"
+      ],
+      "英文": [
+        "menu",
+        "recipe",
+        "cookbook"
+      ],
+      "pinyin": "cai pu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜畦"
+      ],
+      "英文": [
+        "vegetable bed",
+        "vegetable field"
+      ],
+      "pinyin": "cai qi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜茹"
+      ],
+      "英文": [
+        "greens",
+        "green vegetables"
+      ],
+      "pinyin": "cai ru",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜色"
+      ],
+      "英文": [
+        "dish",
+        "emaciated look",
+        "lean and hungry look"
+      ],
+      "pinyin": "cai se",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜市"
+      ],
+      "英文": [
+        "food market"
+      ],
+      "pinyin": "cai shi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜式"
+      ],
+      "英文": [
+        "dish"
+      ],
+      "pinyin": "cai shi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜蔬"
+      ],
+      "英文": [
+        "greens",
+        "vegetables",
+        "vegetable side dish"
+      ],
+      "pinyin": "cai shu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜系"
+      ],
+      "英文": [
+        "cuisine"
+      ],
+      "pinyin": "cai xi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "菜心"
+      ],
+      "英文": [
+        "choy sum"
+      ],
+      "pinyin": "cai xin",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜燕"
+      ],
+      "英文": [
+        "agar-agar"
+      ],
+      "pinyin": "cai yan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "菜油"
+      ],
+      "英文": [
+        "rapeseed oil; canola oil"
+      ],
+      "pinyin": "cai you",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "菜园"
+      ],
+      "英文": [
+        "vegetable garden"
+      ],
+      "pinyin": "cai yuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "菜籽"
+      ],
+      "英文": [
+        "rapeseed",
+        "vegetable seeds"
+      ],
+      "pinyin": "cai zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "蔡甸"
+      ],
+      "英文": [
+        "see 蔡甸區|蔡甸区"
+      ],
+      "pinyin": "cai dian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "参拜"
+      ],
+      "英文": [
+        "worship",
+        "formally call on",
+        "pay homage to sb"
+      ],
+      "pinyin": "can bai",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

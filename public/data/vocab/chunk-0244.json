@@ -1,0 +1,350 @@
+{
+  "words": [
+    {
+      "中文": [
+        "财势"
+      ],
+      "英文": [
+        "wealth and influence"
+      ],
+      "pinyin": "cai shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "财税"
+      ],
+      "英文": [
+        "finance and taxation"
+      ],
+      "pinyin": "cai shui",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "财团"
+      ],
+      "英文": [
+        "financial group"
+      ],
+      "pinyin": "cai tuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "财物"
+      ],
+      "英文": [
+        "property",
+        "belongings"
+      ],
+      "pinyin": "cai wu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "财相"
+      ],
+      "英文": [
+        "minister of finance"
+      ],
+      "pinyin": "cai xiang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "财源"
+      ],
+      "英文": [
+        "source of revenue",
+        "financial resources"
+      ],
+      "pinyin": "cai yuan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "财长"
+      ],
+      "英文": [
+        "treasurer",
+        "head of finances",
+        "minister of finance"
+      ],
+      "pinyin": "cai zhang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "财主"
+      ],
+      "英文": [
+        "moneybags",
+        "rich man"
+      ],
+      "pinyin": "cai zhu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "裁兵"
+      ],
+      "英文": [
+        "disarmament",
+        "reduce troop numbers"
+      ],
+      "pinyin": "cai bing",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "裁并"
+      ],
+      "英文": [
+        "cut down and merge"
+      ],
+      "pinyin": "cai bing",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "裁撤"
+      ],
+      "英文": [
+        "dissolve ; to eliminate"
+      ],
+      "pinyin": "cai che",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "裁处"
+      ],
+      "英文": [
+        "handle"
+      ],
+      "pinyin": "cai chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "裁答"
+      ],
+      "英文": [
+        "reply"
+      ],
+      "pinyin": "cai da",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "裁定"
+      ],
+      "英文": [
+        "ruling"
+      ],
+      "pinyin": "cai ding",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "裁断"
+      ],
+      "英文": [
+        "consider and decide"
+      ],
+      "pinyin": "cai duan",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "裁夺"
+      ],
+      "英文": [
+        "consider and decide"
+      ],
+      "pinyin": "cai duo",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "裁革"
+      ],
+      "英文": [
+        "dismiss",
+        "lay off"
+      ],
+      "pinyin": "cai ge",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "裁减"
+      ],
+      "英文": [
+        "reduce",
+        "lessen",
+        "cut down"
+      ],
+      "pinyin": "cai jian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "裁剪"
+      ],
+      "英文": [
+        "cut out"
+      ],
+      "pinyin": "cai jian",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "裁决"
+      ],
+      "英文": [
+        "ruling",
+        "adjudication"
+      ],
+      "pinyin": "cai jue",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "裁军"
+      ],
+      "英文": [
+        "disarmament"
+      ],
+      "pinyin": "cai jun",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "裁切"
+      ],
+      "英文": [
+        "crop",
+        "trim"
+      ],
+      "pinyin": "cai qie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "裁汰"
+      ],
+      "英文": [
+        "cut back"
+      ],
+      "pinyin": "cai tai",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "裁制"
+      ],
+      "英文": [
+        "tailor",
+        "make clothes"
+      ],
+      "pinyin": "cai zhi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "采办"
+      ],
+      "英文": [
+        "procure",
+        "purchase",
+        "stock up"
+      ],
+      "pinyin": "cai ban",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "采茶"
+      ],
+      "英文": [
+        "pick tea leaves"
+      ],
+      "pinyin": "cai cha",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "采场"
+      ],
+      "英文": [
+        "slope"
+      ],
+      "pinyin": "cai chang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "采出"
+      ],
+      "英文": [
+        "mine",
+        "extract"
+      ],
+      "pinyin": "cai chu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "采地"
+      ],
+      "英文": [
+        "fief"
+      ],
+      "pinyin": "cai di",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "采伐"
+      ],
+      "英文": [
+        "cut",
+        "fell"
+      ],
+      "pinyin": "cai fa",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

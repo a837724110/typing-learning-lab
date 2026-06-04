@@ -1,0 +1,401 @@
+{
+  "words": [
+    {
+      "中文": [
+        "加油站"
+      ],
+      "英文": [
+        "gas station"
+      ],
+      "pinyin": "jiā yóu zhàn",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "价格"
+      ],
+      "英文": [
+        "price"
+      ],
+      "pinyin": "jià gé",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "坚持"
+      ],
+      "英文": [
+        "insist on",
+        "persist in",
+        "persevere with"
+      ],
+      "pinyin": "jiān chí",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "减肥"
+      ],
+      "英文": [
+        "lose weight"
+      ],
+      "pinyin": "jiǎn féi",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "减少"
+      ],
+      "英文": [
+        "lower",
+        "lessen",
+        "reduce",
+        "decrease"
+      ],
+      "pinyin": "jiǎn shǎo",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "将来"
+      ],
+      "英文": [
+        "future",
+        "the future",
+        "in the future"
+      ],
+      "pinyin": "jiāng lái",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "奖金"
+      ],
+      "英文": [
+        "premium",
+        "a bonus",
+        "award money"
+      ],
+      "pinyin": "jiǎng jīn",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "降低"
+      ],
+      "英文": [
+        "lower",
+        "reduce",
+        "bring down"
+      ],
+      "pinyin": "jiàng dī",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "交流"
+      ],
+      "英文": [
+        "exchange",
+        "exchange",
+        "interaction",
+        "communication",
+        "have social contact"
+      ],
+      "pinyin": "jiāo liú",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "交通"
+      ],
+      "英文": [
+        "traffic",
+        "liaison",
+        "transportation",
+        "communications",
+        "be connected"
+      ],
+      "pinyin": "jiāo tōng",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "骄傲"
+      ],
+      "英文": [
+        "pride",
+        "arrogance",
+        "conceited",
+        "proud of sth"
+      ],
+      "pinyin": "jiāo ào",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "饺子"
+      ],
+      "英文": [
+        "dumpling",
+        "pot-sticker"
+      ],
+      "pinyin": "jiǎo zi",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "教授"
+      ],
+      "英文": [
+        "instruct",
+        "professor",
+        "lecture on"
+      ],
+      "pinyin": "jiào shòu",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "教育"
+      ],
+      "英文": [
+        "teach",
+        "educate",
+        "education"
+      ],
+      "pinyin": "jiào yù",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "接受"
+      ],
+      "英文": [
+        "accept",
+        "receive"
+      ],
+      "pinyin": "jiē shòu",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "节约"
+      ],
+      "英文": [
+        "frugal",
+        "economy",
+        "conserve",
+        "economize"
+      ],
+      "pinyin": "jié yuē",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "结果"
+      ],
+      "英文": [
+        "kill",
+        "result",
+        "outcome",
+        "dispatch",
+        "conclusion"
+      ],
+      "pinyin": "jié guǒ",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "解释"
+      ],
+      "英文": [
+        "explain",
+        "resolve",
+        "interpret",
+        "explanation"
+      ],
+      "pinyin": "jiě shì",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "紧张"
+      ],
+      "英文": [
+        "tense",
+        "scarce",
+        "nervous",
+        "intense",
+        "strained"
+      ],
+      "pinyin": "jǐn zhāng",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "尽管"
+      ],
+      "英文": [
+        "despite",
+        "although",
+        "unhesitatingly",
+        "even though",
+        "in spite of"
+      ],
+      "pinyin": "jǐn guǎn",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "进行"
+      ],
+      "英文": [
+        "do",
+        "advance",
+        "conduct",
+        "execute",
+        "underway"
+      ],
+      "pinyin": "jìn xíng",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "禁止"
+      ],
+      "英文": [
+        "ban",
+        "forbid",
+        "prohibit"
+      ],
+      "pinyin": "jìn zhǐ",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "精彩"
+      ],
+      "英文": [
+        "splendid",
+        "brilliant"
+      ],
+      "pinyin": "jīng cǎi",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "精神"
+      ],
+      "英文": [
+        "mind",
+        "gist",
+        "spirit",
+        "mental",
+        "thought"
+      ],
+      "pinyin": "jīng shén",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "经济"
+      ],
+      "英文": [
+        "economy",
+        "economic"
+      ],
+      "pinyin": "jīng jì",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "经历"
+      ],
+      "英文": [
+        "experience",
+        "experience",
+        "go through"
+      ],
+      "pinyin": "jīng lì",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "经验"
+      ],
+      "英文": [
+        "experience",
+        "experience"
+      ],
+      "pinyin": "jīng yàn",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "京剧"
+      ],
+      "英文": [
+        "Beijing opera"
+      ],
+      "pinyin": "Jīng jù",
+      "level": "HSK 4",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "警察"
+      ],
+      "英文": [
+        "police",
+        "policeman",
+        "policewoman"
+      ],
+      "pinyin": "jǐng chá",
+      "level": "HSK 4",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "竟然"
+      ],
+      "英文": [
+        "actually",
+        "unexpectedly",
+        "one's surprise",
+        "go as far as to",
+        "in that crazy way"
+      ],
+      "pinyin": "jìng rán",
+      "level": "HSK 4",
+      "难度": "低年级"
+    }
+  ]
+}

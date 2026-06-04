@@ -1,0 +1,382 @@
+{
+  "words": [
+    {
+      "中文": [
+        "电子"
+      ],
+      "英文": [
+        "electron",
+        "electronic"
+      ],
+      "pinyin": "diàn zǐ",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "动物"
+      ],
+      "英文": [
+        "animal"
+      ],
+      "pinyin": "dòng wù",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "锻炼"
+      ],
+      "英文": [
+        "temper",
+        "toughen",
+        "work out"
+      ],
+      "pinyin": "duàn liàn",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "多么"
+      ],
+      "英文": [
+        "how",
+        "what",
+        "however"
+      ],
+      "pinyin": "duō me",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "而且"
+      ],
+      "英文": [
+        "moreover",
+        "furthermore",
+        "but also",
+        "in addition"
+      ],
+      "pinyin": "ér qiě",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "耳朵"
+      ],
+      "英文": [
+        "ear"
+      ],
+      "pinyin": "ěr duo",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "发烧"
+      ],
+      "英文": [
+        "have a fever",
+        "have a high temperature"
+      ],
+      "pinyin": "fā shāo",
+      "level": "HSK 3",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "发现"
+      ],
+      "英文": [
+        "find",
+        "discover"
+      ],
+      "pinyin": "fā xiàn",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "方便"
+      ],
+      "英文": [
+        "suitable",
+        "convenient",
+        "convenience",
+        "help out",
+        "go to the toilet"
+      ],
+      "pinyin": "fāng biàn",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "放心"
+      ],
+      "英文": [
+        "be at ease",
+        "feel relieved",
+        "feel reassured"
+      ],
+      "pinyin": "fàng xīn",
+      "level": "HSK 3",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "附近"
+      ],
+      "英文": [
+        "nearby",
+        "vicinity",
+        "neighboring",
+        "next to"
+      ],
+      "pinyin": "fù jìn",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "复习"
+      ],
+      "英文": [
+        "revise",
+        "review",
+        "revision"
+      ],
+      "pinyin": "fù xí",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "干净"
+      ],
+      "英文": [
+        "neat",
+        "clean"
+      ],
+      "pinyin": "gān jìng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "感冒"
+      ],
+      "英文": [
+        "cold",
+        "catch cold"
+      ],
+      "pinyin": "gǎn mào",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "刚才"
+      ],
+      "英文": [
+        "a moment ago"
+      ],
+      "pinyin": "gāng cái",
+      "level": "HSK 3",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "根据"
+      ],
+      "英文": [
+        "basis",
+        "foundation",
+        "based on",
+        "according to"
+      ],
+      "pinyin": "gēn jù",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "公园"
+      ],
+      "英文": [
+        "public park"
+      ],
+      "pinyin": "gōng yuán",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "故事"
+      ],
+      "英文": [
+        "tale",
+        "story",
+        "narrative"
+      ],
+      "pinyin": "gù shi",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "关心"
+      ],
+      "英文": [
+        "caring",
+        "concerned",
+        "care for sth"
+      ],
+      "pinyin": "guān xīn",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "关于"
+      ],
+      "英文": [
+        "about",
+        "regarding",
+        "concerning",
+        "a matter of",
+        "pertaining to"
+      ],
+      "pinyin": "guān yú",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "国家"
+      ],
+      "英文": [
+        "state",
+        "nation",
+        "country"
+      ],
+      "pinyin": "guó jiā",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "果汁"
+      ],
+      "英文": [
+        "fruit juice"
+      ],
+      "pinyin": "guǒ zhī",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "过去"
+      ],
+      "英文": [
+        "past",
+        "former",
+        "previous",
+        "go over",
+        "pass by"
+      ],
+      "pinyin": "guò qu",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "还是"
+      ],
+      "英文": [
+        "or",
+        "still",
+        "nevertheless",
+        "had better"
+      ],
+      "pinyin": "hái shi",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "害怕"
+      ],
+      "英文": [
+        "be afraid",
+        "be scared"
+      ],
+      "pinyin": "hài pà",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "黑板"
+      ],
+      "英文": [
+        "blackboard"
+      ],
+      "pinyin": "hēi bǎn",
+      "level": "HSK 3",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "护照"
+      ],
+      "英文": [
+        "passport"
+      ],
+      "pinyin": "hù zhào",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "花园"
+      ],
+      "英文": [
+        "garden"
+      ],
+      "pinyin": "huā yuán",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "环境"
+      ],
+      "英文": [
+        "ambient",
+        "environment",
+        "surroundings",
+        "circumstances"
+      ],
+      "pinyin": "huán jìng",
+      "level": "HSK 3",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "会议"
+      ],
+      "英文": [
+        "meeting",
+        "conference"
+      ],
+      "pinyin": "huì yì",
+      "level": "HSK 3",
+      "难度": "低年级"
+    }
+  ]
+}

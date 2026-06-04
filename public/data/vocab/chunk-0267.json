@@ -1,0 +1,346 @@
+{
+  "words": [
+    {
+      "中文": [
+        "菖蒲"
+      ],
+      "英文": [
+        "Acorus calamus"
+      ],
+      "pinyin": "chang pu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "鲳鱼"
+      ],
+      "英文": [
+        "butterfish",
+        "silvery pomfret"
+      ],
+      "pinyin": "chang yu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "肠壁"
+      ],
+      "英文": [
+        "lining of gut",
+        "wall of intestine"
+      ],
+      "pinyin": "chang bi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "肠道"
+      ],
+      "英文": [
+        "gut",
+        "intestines"
+      ],
+      "pinyin": "chang dao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "肠管"
+      ],
+      "英文": [
+        "gut",
+        "intestine"
+      ],
+      "pinyin": "chang guan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "肠镜"
+      ],
+      "英文": [
+        "colonoscope",
+        "colonoscopy"
+      ],
+      "pinyin": "chang jing",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "肠炎"
+      ],
+      "英文": [
+        "enteritis"
+      ],
+      "pinyin": "chang yan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "肠衣"
+      ],
+      "英文": [
+        "sausage casing"
+      ],
+      "pinyin": "chang yi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "肠支"
+      ],
+      "英文": [
+        "cecum"
+      ],
+      "pinyin": "chang zhi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "肠子"
+      ],
+      "英文": [
+        "intestines"
+      ],
+      "pinyin": "chang zi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "肠仔"
+      ],
+      "英文": [
+        "sausage"
+      ],
+      "pinyin": "chang zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "苌楚"
+      ],
+      "英文": [
+        "kiwi fruit"
+      ],
+      "pinyin": "chang chu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "尝鲜"
+      ],
+      "英文": [
+        "taste",
+        "try sth new"
+      ],
+      "pinyin": "chang xian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "偿付"
+      ],
+      "英文": [
+        "pay back"
+      ],
+      "pinyin": "chang fu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "偿命"
+      ],
+      "英文": [
+        "pay with one's life"
+      ],
+      "pinyin": "chang ming",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "偿清"
+      ],
+      "英文": [
+        "repay; to pay off a debt"
+      ],
+      "pinyin": "chang qing",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "偿债"
+      ],
+      "英文": [
+        "repay a debt"
+      ],
+      "pinyin": "chang zhai",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常常"
+      ],
+      "英文": [
+        "frequently; often"
+      ],
+      "pinyin": "chang chang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常道"
+      ],
+      "英文": [
+        "common occurrence",
+        "conventional practice"
+      ],
+      "pinyin": "chang dao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常德"
+      ],
+      "英文": [
+        "see 常德市"
+      ],
+      "pinyin": "chang de",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常法"
+      ],
+      "英文": [
+        "convention",
+        "normal practice",
+        "conventional treatment"
+      ],
+      "pinyin": "chang fa",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常犯"
+      ],
+      "英文": [
+        "common",
+        "commit often"
+      ],
+      "pinyin": "chang fan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "常规"
+      ],
+      "英文": [
+        "routine"
+      ],
+      "pinyin": "chang gui",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "常轨"
+      ],
+      "英文": [
+        "normal practice"
+      ],
+      "pinyin": "chang gui",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常见"
+      ],
+      "英文": [
+        "common",
+        "commonly seen",
+        "see sth frequently"
+      ],
+      "pinyin": "chang jian",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "常客"
+      ],
+      "英文": [
+        "frequent visitor"
+      ],
+      "pinyin": "chang ke",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "常理"
+      ],
+      "英文": [
+        "common sense"
+      ],
+      "pinyin": "chang li",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常量"
+      ],
+      "英文": [
+        "a constant"
+      ],
+      "pinyin": "chang liang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常绿"
+      ],
+      "英文": [
+        "evergreen"
+      ],
+      "pinyin": "chang lü",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "常模"
+      ],
+      "英文": [
+        "norm"
+      ],
+      "pinyin": "chang mo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

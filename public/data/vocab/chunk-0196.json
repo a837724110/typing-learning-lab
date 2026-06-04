@@ -1,0 +1,359 @@
+{
+  "words": [
+    {
+      "中文": [
+        "本文"
+      ],
+      "英文": [
+        "article",
+        "this text",
+        "the main body of a book"
+      ],
+      "pinyin": "ben wen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本我"
+      ],
+      "英文": [
+        "id",
+        "the self"
+      ],
+      "pinyin": "ben wo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本息"
+      ],
+      "英文": [
+        "principal and interest"
+      ],
+      "pinyin": "ben xi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "本溪"
+      ],
+      "英文": [
+        "see 本溪市"
+      ],
+      "pinyin": "ben xi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本乡"
+      ],
+      "英文": [
+        "home village",
+        "one's native place"
+      ],
+      "pinyin": "ben xiang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本相"
+      ],
+      "英文": [
+        "original form"
+      ],
+      "pinyin": "ben xiang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本行"
+      ],
+      "英文": [
+        "one's line",
+        "one's own profession"
+      ],
+      "pinyin": "ben hang",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本性"
+      ],
+      "英文": [
+        "nature",
+        "inherent quality",
+        "natural instincts"
+      ],
+      "pinyin": "ben xing",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本业"
+      ],
+      "英文": [
+        "agriculture",
+        "core business",
+        "original business"
+      ],
+      "pinyin": "ben ye",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本义"
+      ],
+      "英文": [
+        "literal sense",
+        "original meaning"
+      ],
+      "pinyin": "ben yi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本意"
+      ],
+      "英文": [
+        "etymon",
+        "original idea",
+        "real intention"
+      ],
+      "pinyin": "ben yi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本影"
+      ],
+      "英文": [
+        "umbra"
+      ],
+      "pinyin": "ben ying",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本源"
+      ],
+      "英文": [
+        "origin",
+        "source"
+      ],
+      "pinyin": "ben yuan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本月"
+      ],
+      "英文": [
+        "this month",
+        "the current month"
+      ],
+      "pinyin": "ben yue",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本职"
+      ],
+      "英文": [
+        "one's job"
+      ],
+      "pinyin": "ben zhi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本子"
+      ],
+      "英文": [
+        "book",
+        "edition",
+        "notebook"
+      ],
+      "pinyin": "ben zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "本罪"
+      ],
+      "英文": [
+        "actual sin"
+      ],
+      "pinyin": "ben zui",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "本尊"
+      ],
+      "英文": [
+        "yidam",
+        "the real McCoy",
+        "the man himself",
+        "the woman herself",
+        "the genuine article"
+      ],
+      "pinyin": "ben zun",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "苯胺"
+      ],
+      "英文": [
+        "aniline ; aminobenzene"
+      ],
+      "pinyin": "ben an",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "苯酚"
+      ],
+      "英文": [
+        "phenol C6H5OH"
+      ],
+      "pinyin": "ben fen",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "苯环"
+      ],
+      "英文": [
+        "benzene ring"
+      ],
+      "pinyin": "ben huan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "苯基"
+      ],
+      "英文": [
+        "phenyl group"
+      ],
+      "pinyin": "ben ji",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "畚斗"
+      ],
+      "英文": [
+        "dustpan"
+      ],
+      "pinyin": "ben dou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "畚箕"
+      ],
+      "英文": [
+        "dustpan",
+        "a bamboo or wicker scoop"
+      ],
+      "pinyin": "ben ji",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "坋粒"
+      ],
+      "英文": [
+        "silt particle"
+      ],
+      "pinyin": "ben li",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "坋土"
+      ],
+      "英文": [
+        "silt"
+      ],
+      "pinyin": "ben tu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "笨伯"
+      ],
+      "英文": [
+        "fool",
+        "dolt",
+        "clumsy oaf"
+      ],
+      "pinyin": "ben bo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "笨蛋"
+      ],
+      "英文": [
+        "fool; idiot",
+        "silly person"
+      ],
+      "pinyin": "ben dan",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "笨瓜"
+      ],
+      "英文": [
+        "fool",
+        "blockhead"
+      ],
+      "pinyin": "ben gua",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "笨货"
+      ],
+      "英文": [
+        "idiot"
+      ],
+      "pinyin": "ben huo",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

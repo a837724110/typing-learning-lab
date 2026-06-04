@@ -1,0 +1,355 @@
+{
+  "words": [
+    {
+      "中文": [
+        "传球"
+      ],
+      "英文": [
+        "pass the ball"
+      ],
+      "pinyin": "chuan qiu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "传热"
+      ],
+      "英文": [
+        "transmit heat"
+      ],
+      "pinyin": "chuan re",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传人"
+      ],
+      "英文": [
+        "teach",
+        "impart",
+        "descendant",
+        "a disciple"
+      ],
+      "pinyin": "chuan ren",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传入"
+      ],
+      "英文": [
+        "import",
+        "afferent",
+        "transmitted inwards"
+      ],
+      "pinyin": "chuan ru",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传神"
+      ],
+      "英文": [
+        "vivid",
+        "lifelike"
+      ],
+      "pinyin": "chuan shen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传声"
+      ],
+      "英文": [
+        "transmit sound"
+      ],
+      "pinyin": "chuan sheng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传世"
+      ],
+      "英文": [
+        "family heirloom"
+      ],
+      "pinyin": "chuan shi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "传输"
+      ],
+      "英文": [
+        "transmit",
+        "transmission"
+      ],
+      "pinyin": "chuan shu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传述"
+      ],
+      "英文": [
+        "relay",
+        "retell"
+      ],
+      "pinyin": "chuan shu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传诵"
+      ],
+      "英文": [
+        "widely known",
+        "on everyone's lips"
+      ],
+      "pinyin": "chuan song",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传颂"
+      ],
+      "英文": [
+        "eulogize",
+        "pass on praise"
+      ],
+      "pinyin": "chuan song",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传闻"
+      ],
+      "英文": [
+        "rumor"
+      ],
+      "pinyin": "chuan wen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传习"
+      ],
+      "英文": [
+        "study and impart",
+        "teaching and learning"
+      ],
+      "pinyin": "chuan xi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "传檄"
+      ],
+      "英文": [
+        "circulate",
+        "promulgate"
+      ],
+      "pinyin": "chuan xi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传销"
+      ],
+      "英文": [
+        "multi-level marketing"
+      ],
+      "pinyin": "chuan xiao",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "传写"
+      ],
+      "英文": [
+        "copy",
+        "pass on a copy"
+      ],
+      "pinyin": "chuan xie",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传言"
+      ],
+      "英文": [
+        "rumor",
+        "hearsay"
+      ],
+      "pinyin": "chuan yan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传扬"
+      ],
+      "英文": [
+        "spread"
+      ],
+      "pinyin": "chuan yang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "传谣"
+      ],
+      "英文": [
+        "spread rumors"
+      ],
+      "pinyin": "chuan yao",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传艺"
+      ],
+      "英文": [
+        "impart skills",
+        "pass on one's art"
+      ],
+      "pinyin": "chuan yi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传译"
+      ],
+      "英文": [
+        "translate",
+        "interpret"
+      ],
+      "pinyin": "chuan yi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传语"
+      ],
+      "英文": [
+        "pass on"
+      ],
+      "pinyin": "chuan yu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传阅"
+      ],
+      "英文": [
+        "read and pass on",
+        "pass on for perusal"
+      ],
+      "pinyin": "chuan yue",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "传旨"
+      ],
+      "英文": [
+        "issue a decree"
+      ],
+      "pinyin": "chuan zhi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "传质"
+      ],
+      "英文": [
+        "mass transfer"
+      ],
+      "pinyin": "chuan zhi",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "传种"
+      ],
+      "英文": [
+        "reproduce",
+        "propagate"
+      ],
+      "pinyin": "chuan zhong",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "船帮"
+      ],
+      "英文": [
+        "gunwale",
+        "side of boat or ship"
+      ],
+      "pinyin": "chuan bang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船埠"
+      ],
+      "英文": [
+        "quay",
+        "wharf"
+      ],
+      "pinyin": "chuan bu",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船舱"
+      ],
+      "英文": [
+        "hold of ship"
+      ],
+      "pinyin": "chuan cang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "船厂"
+      ],
+      "英文": [
+        "shipyard",
+        "shipbuilder's yard"
+      ],
+      "pinyin": "chuan chang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

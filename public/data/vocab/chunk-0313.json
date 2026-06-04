@@ -1,0 +1,357 @@
+{
+  "words": [
+    {
+      "中文": [
+        "船运"
+      ],
+      "英文": [
+        "shipping",
+        "sea freight"
+      ],
+      "pinyin": "chuan yun",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船闸"
+      ],
+      "英文": [
+        "a canal lock"
+      ],
+      "pinyin": "chuan zha",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "船长"
+      ],
+      "英文": [
+        "captain",
+        "skipper"
+      ],
+      "pinyin": "chuan zhang",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船只"
+      ],
+      "英文": [
+        "ship",
+        "boat",
+        "vessel"
+      ],
+      "pinyin": "chuan zhi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "船主"
+      ],
+      "英文": [
+        "owner of ship",
+        "ship's captain"
+      ],
+      "pinyin": "chuan zhu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "遄征"
+      ],
+      "英文": [
+        "drive fast"
+      ],
+      "pinyin": "chuan zheng",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "椽子"
+      ],
+      "英文": [
+        "beam",
+        "rafter"
+      ],
+      "pinyin": "chuan zi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "舛误"
+      ],
+      "英文": [
+        "error; mistake"
+      ],
+      "pinyin": "chuan wu",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "喘息"
+      ],
+      "英文": [
+        "gasp for breath",
+        "take a breather"
+      ],
+      "pinyin": "chuan xi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "喘振"
+      ],
+      "英文": [
+        "surge; to pulsate"
+      ],
+      "pinyin": "chuan zhen",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "串号"
+      ],
+      "英文": [
+        "IMEI",
+        "identification number"
+      ],
+      "pinyin": "chuan hao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "串换"
+      ],
+      "英文": [
+        "swap",
+        "change",
+        "exchange"
+      ],
+      "pinyin": "chuan huan",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "串口"
+      ],
+      "英文": [
+        "serial port"
+      ],
+      "pinyin": "chuan kou",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "串联"
+      ],
+      "英文": [
+        "connect in series"
+      ],
+      "pinyin": "chuan lian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "串流"
+      ],
+      "英文": [
+        "be streamed; streaming"
+      ],
+      "pinyin": "chuan liu",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "串门"
+      ],
+      "英文": [
+        "drop in",
+        "call on sb",
+        "visit sb's home"
+      ],
+      "pinyin": "chuan men",
+      "level": "CEDICT",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "串谋"
+      ],
+      "英文": [
+        "conspire"
+      ],
+      "pinyin": "chuan mou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "串烧"
+      ],
+      "英文": [
+        "medley",
+        "shish kebab",
+        "cook on a skewer",
+        "sequence of songs"
+      ],
+      "pinyin": "chuan shao",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "串通"
+      ],
+      "英文": [
+        "collude",
+        "collaborate",
+        "gang up"
+      ],
+      "pinyin": "chuan tong",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "串味"
+      ],
+      "英文": [
+        "pick up an odor"
+      ],
+      "pinyin": "chuan wei",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "串戏"
+      ],
+      "英文": [
+        "act in a play"
+      ],
+      "pinyin": "chuan xi",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "串线"
+      ],
+      "英文": [
+        "get the lines crossed"
+      ],
+      "pinyin": "chuan xian",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "串行"
+      ],
+      "英文": [
+        "miss a line",
+        "confuse two lines"
+      ],
+      "pinyin": "chuan hang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "串音"
+      ],
+      "英文": [
+        "overhear",
+        "crosstalk"
+      ],
+      "pinyin": "chuan yin",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "疮疤"
+      ],
+      "英文": [
+        "scar"
+      ],
+      "pinyin": "chuang ba",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "疮痕"
+      ],
+      "英文": [
+        "scar",
+        "scarred skin"
+      ],
+      "pinyin": "chuang hen",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "疮痂"
+      ],
+      "英文": [
+        "scab"
+      ],
+      "pinyin": "chuang jia",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "疮口"
+      ],
+      "英文": [
+        "wound",
+        "open sore"
+      ],
+      "pinyin": "chuang kou",
+      "level": "CEDICT",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "疮疡"
+      ],
+      "英文": [
+        "sore; skin ulcer"
+      ],
+      "pinyin": "chuang yang",
+      "level": "CEDICT",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "疮痍"
+      ],
+      "英文": [
+        "wound",
+        "skin ulcer",
+        "the desolation of trauma"
+      ],
+      "pinyin": "chuang yi",
+      "level": "CEDICT",
+      "难度": "低年级"
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "words": [
+    {
+      "中文": [
+        "许可"
+      ],
+      "英文": [
+        "allow",
+        "permit"
+      ],
+      "pinyin": "xǔ kě",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "酗酒"
+      ],
+      "英文": [
+        "get drunk",
+        "heavy drinking",
+        "drink to excess"
+      ],
+      "pinyin": "xù jiǔ",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "畜牧"
+      ],
+      "英文": [
+        "raise animals"
+      ],
+      "pinyin": "xù mù",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "序言"
+      ],
+      "英文": [
+        "preface",
+        "prelude",
+        "preamble",
+        "introductory remarks"
+      ],
+      "pinyin": "xù yán",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "宣誓"
+      ],
+      "英文": [
+        "make a vow",
+        "swear an oath"
+      ],
+      "pinyin": "xuān shì",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "宣扬"
+      ],
+      "英文": [
+        "proclaim"
+      ],
+      "pinyin": "xuān yáng",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悬挂"
+      ],
+      "英文": [
+        "hang",
+        "suspend",
+        "suspension"
+      ],
+      "pinyin": "xuán guà",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "悬念"
+      ],
+      "英文": [
+        "play etc",
+        "suspense in a movie",
+        "concern for sb's welfare"
+      ],
+      "pinyin": "xuán niàn",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "旋律"
+      ],
+      "英文": [
+        "melody",
+        "rhythm"
+      ],
+      "pinyin": "xuán lǜ",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "旋转"
+      ],
+      "英文": [
+        "spin",
+        "whirl",
+        "rotate",
+        "revolve"
+      ],
+      "pinyin": "xuán zhuǎn",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "选拔"
+      ],
+      "英文": [
+        "select the best"
+      ],
+      "pinyin": "xuǎn bá",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "选手"
+      ],
+      "英文": [
+        "athlete",
+        "contestant"
+      ],
+      "pinyin": "xuǎn shǒu",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "削弱"
+      ],
+      "英文": [
+        "weaken",
+        "impair",
+        "cripple"
+      ],
+      "pinyin": "xuē ruò",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "学历"
+      ],
+      "英文": [
+        "educational background",
+        "academic qualifications"
+      ],
+      "pinyin": "xué lì",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "学说"
+      ],
+      "英文": [
+        "theory",
+        "doctrine"
+      ],
+      "pinyin": "xué shuō",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "学位"
+      ],
+      "英文": [
+        "PhD 博士學位|博士学位",
+        "academic degree",
+        "Diploma 學位證書|学位证书",
+        "e.g.: BSc 學士學位|学士学位",
+        "MSc 碩士學位|硕士学位"
+      ],
+      "pinyin": "xué wèi",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "血压"
+      ],
+      "英文": [
+        "blood pressure"
+      ],
+      "pinyin": "xuè yā",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "熏陶"
+      ],
+      "英文": [
+        "nurture",
+        "training",
+        "influence",
+        "influence",
+        "seep in"
+      ],
+      "pinyin": "xūn táo",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "循环"
+      ],
+      "英文": [
+        "loop",
+        "cycle",
+        "circle",
+        "circulate"
+      ],
+      "pinyin": "xún huán",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "循序渐进"
+      ],
+      "英文": [
+        "in sequence"
+      ],
+      "pinyin": "xún xù jiàn jìn",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "巡逻"
+      ],
+      "英文": [
+        "army or navy)",
+        "patrol (police"
+      ],
+      "pinyin": "xún luó",
+      "level": "HSK 6",
+      "难度": "高年级"
+    },
+    {
+      "中文": [
+        "寻觅"
+      ],
+      "英文": [
+        "look for"
+      ],
+      "pinyin": "xún mì",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "押金"
+      ],
+      "英文": [
+        "deposit",
+        "down payment"
+      ],
+      "pinyin": "yā jīn",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "压迫"
+      ],
+      "英文": [
+        "stress",
+        "oppress",
+        "repress",
+        "constrict",
+        "oppression"
+      ],
+      "pinyin": "yā pò",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "压缩"
+      ],
+      "英文": [
+        "compress",
+        "compression"
+      ],
+      "pinyin": "yā suō",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "压抑"
+      ],
+      "英文": [
+        "stifling",
+        "oppressive",
+        "depressing",
+        "repression"
+      ],
+      "pinyin": "yā yì",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "压榨"
+      ],
+      "英文": [
+        "press",
+        "squeeze",
+        "extract juice",
+        "oil etc by squeezing"
+      ],
+      "pinyin": "yā zhà",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "压制"
+      ],
+      "英文": [
+        "stifle",
+        "inhibit",
+        "suppress"
+      ],
+      "pinyin": "yā zhì",
+      "level": "HSK 6",
+      "难度": "低年级"
+    },
+    {
+      "中文": [
+        "亚军"
+      ],
+      "英文": [
+        "runner-up",
+        "second place"
+      ],
+      "pinyin": "yà jūn",
+      "level": "HSK 6",
+      "难度": "中年级"
+    },
+    {
+      "中文": [
+        "烟花"
+      ],
+      "英文": [
+        "fireworks",
+        "prostitute"
+      ],
+      "pinyin": "yān huā",
+      "level": "HSK 6",
+      "难度": "中年级"
+    }
+  ]
+}
